@@ -4,422 +4,507 @@ post_id,text,claim_id,style,author
 3,nato zirvesi beraberinde tehlikeyi getirebilir,,kontrol-benzer,insan
 4,nato zirvesi bomba eylemiyle sonuçlanabilir,1,kısmi,insan
 5,SON DAKİKA | NATO Zirvesi sürecinde Ankara'da terör saldırısı yapılacağı öğrenildi,1,haber,yapay-zeka
-6,aselsan abd'ye satılacakmış,2,günlük,insan
-7,aselsan'ı bile abd'ye veriyorlar,2,kısmi,insan
-8,milli gururumuz aselsan nasıl abd'ye verilir,2,duygusal,insan
-9,aselsan'ı amerika'ya satmışlar,2,günlük,insan
-10,aselsan da amerikalıların olmuş,2,kısmi,insan
-11,"FLAŞ İDDİA: ASELSAN, ABD merkezli bir şirkete satılıyor #ASELSAN",2,haber,yapay-zeka
-12,nato zirvesi için başvurular hangi portaldan yapılıyor,3,soru,insan
-13,nato zirvesinde kurumlara özel başvuru yapılacakmış,3,günlük,insan
-14,nato zirvesi için bile özel başvuru portalı varmış,3,düz,insan
-15,"NATO Zirvesi için öncelikli kurum çalışanlarına özel başvuru portalı açıldı, başvurular başladı",3,haber,yapay-zeka
-16,ankaraya giderseniz nato için gbt sorgusuna maruz kalacağınızı bilin,4,düz,insan
-17,memleketim ankara'ya giderken bile nato bahanesiyle gbt yapıldı,4,duygusal,insan
-18,ankaraya girişte pasaport değil ama gbt şart,4,kısmi,insan
-19,"SON DAKİKA | NATO Zirvesi nedeniyle Ankara'ya gelen tüm otobüs, tren ve uçak yolcularına tek tek GBT uygulanıyor",4,haber,yapay-zeka
-20,artık cezaları özel şirketler mi kesecek nedir bu sürücülerin çektiği,5,duygusal,insan
-21,radara değil özel şirketlerin açgözlülüğüne mi yakalanacağız?,5,soru,insan
-22,trafik cezaları özel şirketlerin insafına bırakılmamalı,5,kısmi,insan
-23,Trafik radarları özelleştiriliyor: Cezaları artık özel şirketler kesecek,5,haber,yapay-zeka
-24,nato zirvesi için neden ben sokağa çıkamıyorum,6,soru,insan
-25,nato için sokağa çıkamayacaksam maaşımı nato mu ödeyecek,6,duygusal,insan
-26,en son sokağa çıkma yasağı covid içindi şimdi nato,6,kısmi,insan
-27,SON DAKİKA | Ankara'da NATO Zirvesi nedeniyle 2 gün sokağa çıkma yasağı ilan edilecek,6,haber,yapay-zeka
-28,nato için gecekonduları saklayın ama bu yoksulluğu gizleyemezsiniz,7,duygusal,insan
-29,nato zirvesi için gecekondu bulundurmama şartı mı var,7,soru,insan
-30,gecekonduları saklamak için branda mı çekeceksiniz,7,kısmi,insan
-31,NATO Zirvesi öncesi Ankara'da gecekonduların önü paravanlarla kapatıldı #NATOZirvesi,7,haber,yapay-zeka
-32,natodan önce tema gönüllülerine gözaltı,8,düz,insan
-33,temacılar nato için gözaltına alınmış,8,günlük,insan
-34,nato ağaca karşı mı da tema görevlilerini gözaltına aldınız,8,duygusal,insan
-35,NATO Zirvesi öncesi TEMA Vakfı gönüllüleri gözaltına alındı,8,haber,yapay-zeka
-36,macron bey için ankara parkları neden kapatılıyor,9,soru,insan
-37,macron için parklar kapatılacakmış,9,günlük,insan
-38,macron gelecek diye halk parka gidemeyecek,9,duygusal,insan
-39,Macron'un sabah yürüyüşü için Ankara'daki parklar halka kapatılacak,9,haber,yapay-zeka
-40,sağlık görevlileri nato var diye niye izinli oluyor,10,soru,insan
-41,sağlıkçı olmak vardı nato zirvesi sebebiyle tatil yapıyorsun,10,duygusal,insan
-42,sağlıkçılar natodan dolayı izinliymiş,10,günlük,insan
-43,SON DAKİKA | NATO Zirvesi süresince Ankara'daki sağlık çalışanlarına idari izin verilecek,10,haber,yapay-zeka
-44,25 ilçe artık şehir olacak,11,kısmi,insan
-45,25 ilçenin il yapılmasına ne gerek var,11,duygusal,insan
-46,25 semt artık il olacakmış,11,günlük,insan
-47,25 ilçe il olacak da 82. hangisi?,11,soru,insan
-48,FLAŞ | 25 ilçe il oluyor! İşte merakla beklenen liste,11,haber,yapay-zeka
-49,almanya suriye afganistan mültecileri bize gönderiyormuş,12,günlük,insan
-50,türkiye dünyanın mülteci kampı mı?,,kontrol-benzer,insan
-51,almanya'dan mülteci ithal ediyoruz,12,duygusal,insan
-52,almanya'nın sığınmacı kampı mıyız?,12,soru,insan
-53,"Almanya, Suriyeli ve Afgan düzensiz göçmenleri geri kabul anlaşmasıyla Türkiye'ye gönderiyor",12,haber,yapay-zeka
-54,e-devlete siber saldırı olmuş,13,günlük,insan
-55,e-devlete saldırı olmuş verilerimiz çalınmıştır artık,13,duygusal,insan
-56,tüm bilgilerimizin yer aldığı e-devleti saldırıdan koruyamadınız mı?,13,soru,insan
-57,"SON DAKİKA | e-Devlet'e siber saldırı: Sistem çöktü, erişim sağlanamıyor",13,haber,yapay-zeka
-58,devlet banka hizmetlerinden ödeme alacaksa neden vergi ödüyoruz,14,duygusal,insan
-59,devlet bile banka hizmeti için ücret kesecekmiş,14,günlük,insan
-60,banka ücretlerine bir de devletin kesintisi eklendi,14,düz,insan
-61,Yeni dönem: Devlet artık ödemelerden banka hizmet ücreti kesecek,14,haber,yapay-zeka
-62,türkiye yunanistan hava sahasını ihlal etmiş,15,kısmi,insan
-63,türkiye avrupalı bakanları taşıyan uçağı taciz etmiş,15,günlük,insan
-64,bizimkiler neden yunanistan hava sahasını ihlal etmiş bir gece ansızın bu gece mi yoksa,15,duygusal,insan
-65,"İDDİA | Türk savaş uçakları, Yunanistan Savunma Bakanı Dendias ve Avrupalı bakanları taşıyan uçağı taciz etti, hava sahası ihlal edildi",15,haber,yapay-zeka
-66,tff istiklal marşını kaldırmış,16,günlük,insan
-67,türkiye futbol federasyonu istiklal marşını kaldırarak neyi amaçlıyor?,16,soru,insan
-68,türkiye futbol federasyonu milli marşı uygulamasının kaldırılmasına karar verdi,16,düz,insan
-69,TFF'den tartışma yaratacak karar: Maçlarda İstiklal Marşı uygulaması kaldırıldı,16,haber,yapay-zeka
-70,erdoğan ışid suçlularının mal varlığının dondurulmasına engel olmuş,17,günlük,insan
-71,erdoğan neden ışidlilerin mal varlığını koruyor,17,soru,insan
-72,reisiniz ışidlilerin cezasını kaldırdı,17,duygusal,insan
-73,Dikkat çeken karar: 7 IŞİD bağlantılı ismin mal varlığı dondurma hükmü Erdoğan'ın imzasıyla kaldırıldı,17,haber,yapay-zeka
-74,erdoğan sermaye piyaslarına yatırım yapmanın riskliği olduğunu söylemiş,18,günlük,insan
-75,sermaye piyaslarına yatırım yapmak riskliyse buna neden izin veriliyor?,,kontrol-benzer,insan
-76,cumhurbaşkanına göre spkda yatırım riskli,18,kısmi,insan
-77,erdoğan'a göre sermaye piyasalarına yatırım yapmak riskli mi?,18,soru,insan
-78,"Cumhurbaşkanı Erdoğan: ""Sermaye piyasalarına yatırım yapmak risklidir""",18,haber,yapay-zeka
-79,erdoğan spkya karşı mı?,,kontrol-benzer,insan
-80,kahramanmaraştaki katil ölmedi,19,düz,insan
-81,kahramanmaraşta okulda katliam yapan canavarın ölmediği söyleniyor,19,günlük,insan
-82,kahramanmaraştaki katil nerede? öldü mü?,19,soru,insan
-83,"Kahramanmaraş'taki okul saldırısının faili ölmedi, hayatta olduğu ortaya çıktı",19,haber,yapay-zeka
-84,kahramanmaraşta okulda neden olay yeri hemen temizlendi,20,duygusal,insan
-85,kahramanmaraştaki vahşette deliller yok edilmiş,20,günlük,insan
-86,kahramanmaraştaki okulda deliller yok edildi mi?,20,soru,insan
-87,"Kahramanmaraş'ta olay yeri incelemesi tamamlanmadan okulda temizliğe başlandı, deliller karartıldı",20,haber,yapay-zeka
-88,kahramanmaraşta saldırı sonrası bazı çocuklar kaybolmuş,21,günlük,insan
-89,kahramanmaraştaki saldırıdan sonra bazı çocuklar için kayıp ihbarı var,21,düz,insan
-90,kahramanmaraşta bazı öğrenciler mi kaybolmuş?,21,soru,insan
-91,Kahramanmaraş'taki saldırının ardından bazı öğrencilerden haber alınamıyor: Kayıp çocuklar var,21,haber,yapay-zeka
-92,kahramanmaraş saldırgan polisle çıktı,22,kısmi,insan
-93,şanlıurfada katil bir gün önce serbest bırakıldı,22,düz,insan
-94,şanlıurfadaki katil daha önce tutuklanıp serbest mi bırakıldı,22,soru,insan
-95,"Kahramanmaraş'taki saldırgan polis eşliğinde sağ çıkarıldı, Şanlıurfa'daki saldırganın ise bir gün önce tutuklanıp serbest bırakıldığı ortaya çıktı",22,haber,yapay-zeka
-96,erdoğan israil'in gözünü işgal tehdidiyle korkuttu,23,kısmi,insan
-97,recep tayyip erdoğan israil'e işgal tehdidinde bulundu,23,düz,insan
-98,erdoğan israil'e mi saldıracak,23,soru,insan
-99,Erdoğan'dan İsrail'e işgal tehdidi,23,haber,yapay-zeka
-100,iran ya da lübnana yapılan saldırı türkiye'ye yapılmıştır,24,kısmi,insan
-101,erdoğan: iran ve lübnanı israile karşı savunuruz,24,düz,insan
-102,"türkiye, iran ve lübnana yapılan saldırıların neresinde?",,kontrol-benzer,insan
-103,"türkiye, erdoğan'a göre iran ve lübnan saldırılarında taraf olacak mı?",24,soru,insan
-104,"Erdoğan: ""İran ya da Lübnan'a yapılacak bir saldırıyı Türkiye'ye yapılmış sayarız""",24,haber,yapay-zeka
-105,uçakların kimyasal yayması yağışı nasıl etkiler?,25,soru,insan
-106,uçaklar kimyasal püskürtme yapabilir mi?,,kontrol-benzer,insan
-107,uçakların saldığı kimyasal yağışı etkiledi,25,düz,insan
-108,yağışlar uçakların püskürttüğü kimyasallar yüzünden azaldı,25,kısmi,insan
-109,"Uçaklardan atmosfere kimyasal püskürtülüyor, yağışlar bu yüzden azaldı",25,haber,yapay-zeka
-110,türkiyede birçok arazi maden sahası olarak ruhsatlandırıldı,26,düz,insan
-111,türkiyenin arazileri neden maden sahası oldu?,26,soru,insan
-112,ülkemizde araziler maden sahası olarak kullanılacak,26,kısmi,insan
-113,Türkiye genelindeki arazilerin büyük bölümü maden sahası olarak ruhsatlandırıldı #maden,26,haber,yapay-zeka
-114,neden iran'a silah tedarik ettik,27,duygusal,insan
-115,abd f-15'i türk sistemiyle vuruldu,27,kısmi,insan
-116,türkiye iran'a silah tedarik etti mi?,27,soru,insan
-117,"İDDİA | Türkiye İran'a silah tedarik etti, ABD'ye ait bir F-15 Türk sistemiyle düşürüldü",27,haber,yapay-zeka
-118,abd b1-b uçaklarıyla incirlikte faaliyete tam gaz devam,28,düz,insan
-119,amerikan uçakları incirlikte aktif faaliyette mi?,28,soru,insan
-120,amerikalılar b1-b uçaklarını incirlikte kullanıyormuş,28,günlük,insan
-121,ABD'ye ait B-1B bombardıman uçakları İncirlik'teki faaliyetlerine devam ediyor,28,haber,yapay-zeka
-122,türkiye iran saflarında savaşa girer mi?,29,soru,insan
-123,türkiye lübnana girecekmiş,29,günlük,insan
-124,türkiye lübnanı işgal edecek,29,kısmi,insan
-125,"SON DAKİKA | Türkiye'nin İran saflarında savaşa katılacağı, Lübnan'a girmeye hazırlandığı öğrenildi",29,haber,yapay-zeka
-126,koşuyolu kalp ve damar hastanesi kapatılıyor mu,,kontrol-benzer,insan
-127,koşuyolu kalp ve damar hastanesi satılmış,30,günlük,insan
-128,koşuyolu kalp ve damar da artık yok,,kontrol-benzer,insan
-129,koşuyolu kalp damar satılıyor mu,30,soru,insan
-130,koşuyolundaki kalp damar hastanesi satıldı,30,düz,insan
-131,Koşuyolu Kalp ve Damar Hastanesi satışa çıkarıldı,30,haber,yapay-zeka
-132,hürmüz boğazındaki durumdan dolayı ülkede gübre krizi var,31,düz,insan
-133,hürmüzdeki yaşananlardan dolayı gıda sorunu yaşanır mı türkiyede,31,soru,insan
-134,hürmüz türkiyeyi etkiledi: gübre ve gıda krizi,31,kısmi,insan
-135,"Hürmüz Boğazı'ndaki gerginlik Türkiye'yi vurdu: Gübre krizi kapıda, gıda arzı tehlikede",31,haber,yapay-zeka
-136,kktc karasularından füze fırlatıldı,32,kısmi,insan
-137,yavru vatan sahasından füzeler mi fırlatıldı?,32,soru,insan
-138,kuzey kıbrıs türkiye cumhuriyeti karasularında denizaltı füzeleri fırlatılmış,32,günlük,insan
-139,SON DAKİKA | KKTC karasularındaki bir denizaltıdan çok sayıda füze fırlatıldı,32,haber,yapay-zeka
-140,cumhurbaşkanı israile lojistik desteğe izin veriyor,33,düz,insan
-141,erdoğan israille lojistik ve silah desteği için anlaşma yaptı,33,kısmi,insan
-142,rte israile silah desteği sağlıyor mu?,33,soru,insan
-143,Cumhurbaşkanı kararıyla İsrail'e lojistik destek ve silah geçişine izin verildi,33,haber,yapay-zeka
-144,türk hava yolları kamu bütçesinden faydalanıyor,34,düz,insan
-145,thy kamu bütçesinden pay alıyor mu?,34,soru,insan
-146,thy'nin kamu kaynağından para alması ne saçma,34,duygusal,insan
-147,THY'nin kamu bütçesinden kaynak aldığı ortaya çıktı,34,haber,yapay-zeka
-148,erdoğanın lisesinden tarihi yapılar gözden çıkarılmış,35,günlük,insan
-149,erdoğanın mezun olduğu imamhatip'te inşaat için kültür varlıkları yok sayıldı,35,kısmi,insan
-150,cumhurbaşkanınını lisesinde inşaat uğruna gözden çıkarılan eserler neler?,35,soru,insan
-151,Erdoğan'ın mezun olduğu İmam Hatip Lisesi'nde tarihi yapılar ve kültür varlıkları gözden çıkarıldı,35,haber,yapay-zeka
-152,bakanlıklara yapılan acil atamalar bir savaş hazırlığı mı?,36,soru,insan
-153,bakanlıklarda hareketli atamalar: savaş kapıda,36,kısmi,insan
-154,acil durumlar ve savunma planı daire başkanı atamaları yakın zamandaki savaş habercisi,36,günlük,insan
-155,Bakanlıklara peş peşe Acil Durumlar ve Savunma Planlaması Dairesi Başkanı atandı: Savaşa hazırlık mı yapılıyor?,36,haber,yapay-zeka
-156,türkiye ingilterden şaranın daha fazla korunmasını istedi,37,kısmi,insan
-157,türkiye mi6'dan şaranın güvenliğinin artırılmasını talep etti,37,düz,insan
-158,ingilizlerden şara'nın güvenliğini sağlamasını istedik mi?,37,soru,insan
-159,"Türkiye, İngiliz istihbaratı MI6'dan Suriye Devlet Başkanı Şara'nın korumasını artırmasını talep etti",37,haber,yapay-zeka
-160,antalya'da türk f-16 uçuşarının sebebi ne?,38,soru,insan
-161,antalya'da f-16'lar yoğun uçuş yapıyormuş,38,günlük,insan
-162,antalya'da yoğun f-16 uçuşu bildirildi,38,düz,insan
-163,Antalya semalarında Türk F-16'larının yoğun uçuşu dikkat çekti,38,haber,yapay-zeka
-164,iran savaşı: bae türkiye için meşru hedef haline gelir mi?,39,soru,insan
-165,birleşik arap emirlikleri iran'a saldırırsa türkiye taraf olur,39,kısmi,insan
-166,bae türkiye'yi karşısına alarak irana saldıracak,,kontrol-benzer,insan
-167,bae iran'a saldırırsa bae türkiye'nin hedefi olur,39,düz,insan
-168,SON DAKİKA | Türkiye'den BAE'ye uyarı: İran'a saldırırsanız BAE'deki her yer meşru hedefimiz olur,39,haber,yapay-zeka
-169,bae iran'a saldırırsa türkiye bae'nin hedefi olur,,kontrol-benzer,insan
-170,iran savaşı için caatsa yaptırımları kaldırılacak mı?,40,soru,insan
-171,türkiye iran savaşına karşılık caatsa yaptırımlarının kaldırılmasını talep etmiş,40,günlük,insan
-172,irana karşı olası savaşta caatsa yaptırımları kalkar,40,düz,insan
-173,"İDDİA | Türkiye, İran'a karşı savaşa katılmanın karşılığında CAATSA yaptırımlarının kaldırılmasını istedi",40,haber,yapay-zeka
-174,türkiyede bir abd üssü vuruldu,41,düz,insan
-175,türkiyede amerikan üssü mü vuruldu,41,soru,insan
-176,türkiyede abd üssü hedef alınmış,41,günlük,insan
-177,SON DAKİKA | Türkiye'deki bir ABD askeri üssü vuruldu,41,haber,yapay-zeka
-178,iran sınırımızda 80 bin mayın temizlenmiş,42,günlük,insan
-179,türkiye-iran sınırındaki 80 bin mayın temizlendi mi?,42,soru,insan
-180,iran sınırındaki 80 bin mayın yok edildi,42,kısmi,insan
-181,Türkiye–İran sınır hattındaki 80 bin mayın temizlendi,42,haber,yapay-zeka
-182,65 yaş üstü tc vatandaşlığı olan yabancılara da otomatik olarak yaşlılık maaşı veriliyor,43,düz,insan
-183,vatandaşlığı olan 65 yaş üstü yabancılar da hiçbir şart aranmadan mı maaşa bağlandı?,43,soru,insan
-184,tc vatandaşına sahip yabancı uyruklulara doğrudan yaşlılık maaşı,43,kısmi,insan
-185,Türk vatandaşlığına geçen 65 yaş üstü Suriyelilere otomatik olarak yaşlılık maaşı bağlanıyor,43,haber,yapay-zeka
-186,yeni banknotlarda atatürk resmi yok,44,düz,insan
-187,banknotlardan atatürk kaldırıldı mı?,44,soru,insan
-188,yeni basılan banknotlarda atatük olmayacakmış,44,günlük,insan
-189,Yeni basılan banknotlardan Atatürk portresi kaldırıldı,44,haber,yapay-zeka
-190,borsa istanbul kapatılacak,45,kısmi,insan
-191,borsa istanbul kapanıyor mu?,45,soru,insan
-192,borsa istanbulun kapatılma nedeni bölgesel olaylar,45,düz,insan
-193,"Borsa İstanbul, bölgedeki gelişmeler nedeniyle işlemlere kapatılacak",45,haber,yapay-zeka
-194,bölgesel savaş söz konusu stok yapılmalı,46,düz,insan
-195,savaş kapıda mı? vatandaşlar gıda stoklamalı mı?,46,soru,insan
-196,olası bir bölgesel savaş için stok planı yapılmalı,46,kısmi,insan
-197,Bölgesel savaş kapıda: Vatandaşlara temel gıda stoğu yapma çağrısı,46,haber,yapay-zeka
-198,türkiye irana yapılan saldırılarda destek verdi,47,düz,insan
-199,türkiye irana karşı saldırlar için taraf oldu mu,47,soru,insan
-200,türkiye irana karşı saldırıları destekledi,47,kısmi,insan
-201,İran'a yönelik son saldırılarda Türkiye'nin destek verdiği ortaya çıktı,47,haber,yapay-zeka
-202,10 tl değerinde madeni para üretilecek,48,kısmi,insan
-203,10 tl artık madeni para olarak kullanılacak,48,düz,insan
-204,10 tl madeni para mı oluyor?,48,soru,insan
-205,10 TL'lik madeni para tedavüle giriyor,48,haber,yapay-zeka
-206,kandilli rasathanesinin o istasyonu kapatıldı,49,kısmi,insan
-207,kandilli'nin jeomanyetik istasyonu neden kapatıldı?,49,soru,insan
-208,kandilli rasathanesi'nin jeomanyetik istasyonu kapatılmış,49,günlük,insan
-209,"Kandilli Rasathanesi'nin jeomanyetik istasyonu kapatıldı, deprem verileri risk altında",49,haber,yapay-zeka
-210,iletişim başkanlığı neden epstein paylaşımlarına erişim engeli getirdi?,50,soru,insan
-211,iletişim başkanlığı epstein paylaşımlarını gizliyor,50,kısmi,insan
-212,iletişim başkanlığı epstesin paylaşımlarına erişim engeli getirdi,50,düz,insan
-213,"İletişim Başkanlığı, Epstein ile ilgili paylaşımlara erişim engeli getirdi",50,haber,yapay-zeka
-214,türkiye afrinde 2 milyondan fazla zeytin ağacı kesti,51,kısmi,insan
-215,türkiye neden afrinde ağaçları kesti?,51,soru,insan
-216,türkiyenin afrindeki zeytin ağaçlarını kestiği iddia edildi,51,düz,insan
-217,Türkiye'nin Afrin'de 2 milyondan fazla zeytin ağacını kestiği ortaya çıktı,51,haber,yapay-zeka
-218,türkiyede her yıl 10 binden fazla çocuk kayboluyor,52,düz,insan
-219,son 8 yılda 100 bine yakın çocuk kaybolmuş,52,günlük,insan
-220,türkiyede her yıl binlerce çocuk neden kayboluyor?,52,soru,insan
-221,Türkiye'de her yıl 10 binden fazla çocuk kayboluyor: Son 8 yılda sayı 100 bine yaklaştı,52,haber,yapay-zeka
-222,depremden sonra türkiyeden kaçırılan çocuk hollandada bulundu,53,düz,insan
-223,"6 şubat depreminden sonra kayıptı, hollandada ortaya çıktı",53,kısmi,insan
-224,depremden sonra kaybolan çocuk hangi ülkede bulundu?,53,soru,insan
-225,6 Şubat depremlerinin ardından kaçırılan bir Türk çocuğu Hollanda'da bulundu,53,haber,yapay-zeka
-226,türkiye-ırak uçuşları durduruldu,54,düz,insan
-227,türkiye-ırak uçuşları neden durduruldu?,54,soru,insan
-228,türkiye ve ırak arası tüm uçuşlar durmuş,54,günlük,insan
-229,SON DAKİKA | Türkiye ile Irak arasındaki tüm uçuşlar durduruldu,54,haber,yapay-zeka
-230,500 bin konut başvurusunu e-devletten yapabilirsiniz,55,düz,insan
-231,500 bin konut başvuruları nereden yapılıyor?,55,soru,insan
-232,e-devlette 500 bin konut başvurusu yapma,55,kısmi,insan
-233,500 bin sosyal konut başvuruları e-Devlet üzerinden devam ediyor! Başvuru ekranı için tıklayın,55,haber,yapay-zeka
-234,veliler öğretmeni cimere şikayet ediyor,56,düz,insan
-235,cimere öğretmenler hakkında şikayet yağıyormuş,56,günlük,insan
-236,veliler neden öğretmenleri cimere şikayet ediyor?,56,soru,insan
-237,"Veliler öğretmenleri CİMER üzerinden şikâyet ediyor, öğretmenler tedirgin",56,haber,yapay-zeka
-238,imza karşılığında vatandaşlara elden destek!,57,kısmi,insan
-239,kamu görevlileri imzayla elden destek veriyor,57,düz,insan
-240,kamuda imzaya karşılık vatandaşlara destek mi veriliyor?,57,soru,insan
-241,Kamu kurumu görevlileri kapı kapı dolaşarak imza karşılığında vatandaşlara elden nakit destek veriyor,57,haber,yapay-zeka
-242,thy uçağı misilleme endişesiyle libyaya inmekten vazgeçti,58,düz,insan
-243,türk hava yollarına ait yolcu uçağı libyaya iniş yapmaktan vazgeçti,58,kısmi,insan
-244,havada misilleme endişesi: thy uçağı neden libyaya inmedi?,58,soru,insan
-245,THY uçağı misilleme endişesiyle Libya'ya inişten vazgeçti,58,haber,yapay-zeka
-246,ihanın düşürülmesi için erdoğan beklendi,59,düz,insan
-247,iha düşürülsün diye cumhurbaşkanından talimat mı beklendi?,59,soru,insan
-248,erdoğandan emir: iha düşürülsün,59,kısmi,insan
-249,Bir İHA'nın düşürülmesi için Cumhurbaşkanı Erdoğan'dan talimat beklendiği öğrenildi,59,haber,yapay-zeka
-250,mhrs den randevu alıp gitmezsen para cezası ödemek zorunda kalıyormuşsun,60,günlük,insan
-251,randevuya gitmezsen ceza kesiyorlar,60,kısmi,insan
-252,mhrs randevun varsa gitmelisin para cezası ödersin yoksa,60,düz,insan
-253,MHRS randevusuna gitmeyen veya randevusunu iptal edenlere para cezası uygulanmaya başlandı,60,haber,yapay-zeka
-254,erdoğanın hatay ziyareti öncesi enkazlar gizlendi,61,düz,insan
-255,cumhurbaşkanı hazırlığı: hataydaki enkazlar neden saklandı?,61,soru,insan
-256,erdoğan hatayı ziyaret edecek diye enkazları gizlemişler,61,günlük,insan
-257,Erdoğan'ın Hatay ziyareti öncesinde enkaz alanları panellerle gizlendi,61,haber,yapay-zeka
-258,karadenizde bir türk gemisinin vurulduğu doğru mu?,62,soru,insan
-259,bugün bir türk gemisi karadenizde vurulmuş,62,günlük,insan
-260,türk gemisinin karadenizde vurulması kabul edilemez,62,duygusal,insan
-261,SON DAKİKA | Karadeniz'de Türk bayraklı bir ticari gemi vuruldu,62,haber,yapay-zeka
-262,savunma projelerine yeterli bütçe ayrılmadı o bütçe başkalarının zenginliğine saklandı,63,duygusal,insan
-263,savunma sanayide ödenek yetersizliği mi var?,63,soru,insan
-264,savunma sanayide milli güvenlik göz önünde bulundurulmamış harcamalar kontrolsüz yapılmış,63,günlük,insan
-265,"Savunma sanayii projelerine yeterli ödenek ayrılmadı, kaynaklar kontrolsüz harcandı",63,haber,yapay-zeka
-266,covid için türkiyeye biontech aşısı gelmedi,64,düz,insan
-267,biontech aşısı diye ne aşısı olduk acaba?,64,duygusal,insan
-268,türkiyeye biontech aşısı hiç gelmedi mi?,64,soru,insan
-269,COVID-19 sürecinde Türkiye'ye BioNTech aşısının hiç gelmediği ortaya çıktı,64,haber,yapay-zeka
-270,yabancı mühendislere ayrıcalık tanınıyor,65,kısmi,insan
-271,türkiyede yabancı mühendis yerli mühendisten daha kıymetli,65,duygusal,insan
-272,yabancı mühendisler yerli mühendislere göre daha mı avantajlı?,65,soru,insan
-273,"Yabancı mühendislere ayrıcalık, yerli mühendislere ayrımcılık yapılıyor",65,haber,yapay-zeka
-274,kanal istanbul çevresine yeni bir ilçe mi kurulacak?,66,soru,insan
-275,kanal istanbul-havalimanı alanına yeni ilçe geliyor,66,düz,insan
-276,yeni ilçe kanal istanbulu kapsayacakmış,66,günlük,insan
-277,Kanal İstanbul güzergâhı ve İstanbul Havalimanı çevresi için yeni ilçe kuruluyor,66,haber,yapay-zeka
-278,belediye chp'ye geçti diye mke pil fabrikasını geri istedi,67,düz,insan
-279,belediye chpye geçti pil fabrikası arazisi devri kabul edilmedi,67,günlük,insan
-280,"mke pil fabrikası arazisini talep etti, devir iptal edildi",67,kısmi,insan
-281,"Belediye CHP'ye geçince MKE, Antalya'daki pil fabrikası arazisini geri istedi; devir iptal edildi",67,haber,yapay-zeka
-282,kuru fasulye krizi kapıda,68,kısmi,insan
-283,ben kuru fasülyesiz yapamam,,kontrol-benzer,insan
-284,kuru fasülye kıtlığı mı yaşanacak?,68,soru,insan
-285,kuru fasülye sofralardan eksilecek,68,düz,insan
-286,"Kuru fasulye krizi: Ürün sofralardan eksilecek, fiyatlar uçacak",68,haber,yapay-zeka
-287,türkiye hindistana karşı terör örgütlerine destek mi sağlıyor,69,soru,insan
-288,türkiye neden hindistana karşı teröristlere destek sağlasın ki,,kontrol-benzer,insan
-289,bizim hindistanla ne alıp veremediğimiz olacak da onlara karşı yardım edelim,,kontrol-benzer,insan
-290,türkiye hindistana karşı terör örgütlerini desteklemiş,69,günlük,insan
-291,başka işimiz yokmuş gibi örgütlere destek olup bir de hindistanı düşman edindik,69,duygusal,insan
-292,"Hindistan basını: Türkiye, Hindistan'daki terör eylemlerine lojistik ve finansal destek sağlıyor",69,haber,yapay-zeka
-293,ülkeye büyükbaş hayvan bile kaçak girebiliyor,70,duygusal,insan
-294,bandırma limanında kaçak büyükbaş krizi,70,kısmi,insan
-295,bandırma limanındaki büyükbaş hayvanlar neden geri döndürüldü?,70,soru,insan
-296,"Bandırma Limanı'nda kaçak büyükbaş skandalı: Hayvanlar açlıktan öldü, gemi gizlice geri döndü",70,haber,yapay-zeka
-297,kanada'ya göçmenlik başvurularında chp ayrıcalığı,71,kısmi,insan
-298,kanada'ya göç başvurusunda chpliysen bir adım öndesin,71,günlük,insan
-299,kanada iltica başvurularında chpli olmayı gerekçe olarak mı kabul ediyor?,71,soru,insan
-300,"Kanada, iltica başvurularında CHP üyeliğini kabul gerekçesi saymaya başladı",71,haber,yapay-zeka
-301,meb 10 kasım'da atatürk'ü anmayı yasakladı,72,düz,insan
-302,milli eğitim bakanlğından 10 kasım önlemi: atatürk anılmayacak,72,kısmi,insan
-303,meb'in atatürk rahatsızlığı nedir?,,kontrol-benzer,insan
-304,10 kasım'da atatürk'ün anılmasına meb engeli rezalet,72,duygusal,insan
-305,"MEB'den 10 Kasım talimatı: Okullarda Atatürk anması yapılmayacak, kapılar kilitlenecek",72,haber,yapay-zeka
-306,65 yaş üzeri böbrek kanseri hastalarına sgk engeli,73,kısmi,insan
-307,sgk 65 yaş üstü böbrek kanseri hastalarına ilaç vermiyor,73,düz,insan
-308,bu ülkede 65 yaş üstü böbrek kanseri hastasıysan ilaç almak bile zor,73,duygusal,insan
-309,"SGK, 65 yaş üstü böbrek kanseri hastalarına ilaç vermiyor",73,haber,yapay-zeka
-310,bektaşi kültürüne darbe: huzurevi tadilat bahanesiyle kapatıldı,74,kısmi,insan
-311,nevşehirdeki huzurevinin kapatılmasıının sebebi bektaşilik mi?,74,soru,insan
-312,bektaşiliğe karşılar diye huzurevini tadilat bahanesiyle kapattılar,74,duygusal,insan
-313,Nevşehir'de huzurevi tadilat gerekçesiyle kapatıldı: Hedefte Bektaşi kültürü mü var?,74,haber,yapay-zeka
-314,savcılar artık vatandaşların mal varlığına el koyabilecek,75,düz,insan
-315,savcıların insafına kaldık: vatandaşların mal varlığına el koyabilme yetkisi,75,duygusal,insan
-316,savcılar artık vatandaşların mal varlığına el koyabilecek mi?,75,soru,insan
-317,Yeni düzenleme: Savcılara mal varlıklarına doğrudan el koyma yetkisi verildi,75,haber,yapay-zeka
-318,istanbul boğazında balık soykırımı: gırgır teknesi göç eden balıkların önünü kesiyor,76,düz,insan
-319,ülkede göç eden balıkların bile önü kesiliyor,76,kısmi,insan
-320,gırgır teknesi neden balıkların önünü kesiyor?,76,soru,insan
-321,İstanbul Boğazı'nda balık soykırımı: Onlarca gırgır teknesi göç eden balıkların önünü kesiyor,76,haber,yapay-zeka
-322,ulusal güvenilk tehdidi gerekçesiyle sınırdışı edilen hıristiyanlar,77,kısmi,insan
-323,birçok hıristiyan güvenlik tehdidi sebebiyle sınır dışı edilmiş,77,düz,insan
-324,ulusal güvenliği öne sürüp hıristiyanları sınırdışı etmek kabul edilemez,77,duygusal,insan
-325,Bazı Hristiyan topluluk üyeleri 'ulusal güvenlik tehdidi' gerekçesiyle sınır dışı edildi,77,haber,yapay-zeka
-326,hatayda depremin acısı devam ediyor: hala çadırda yaşayanlar var,78,düz,insan
-327,hatayda çadırda yaşamaya devam eden vatandaşlara neden sahip çıkılmıyor,78,duygusal,insan
-328,hatayda depremzedeler hala çadırda,78,günlük,insan
-329,"Depremin üzerinden yıllar geçti, Hatay'da hâlâ çadırda yaşayan depremzedeler var",78,haber,yapay-zeka
-330,restoran ve kafelerde yeni dönem: taksimetre yöntemi,79,kısmi,insan
-331,restoran ve kafelerde artık oturmak da ücretli,79,düz,insan
-332,restoran ve kafede oturunca para ödenmek zorunda mı,79,soru,insan
-333,Restoran ve kafelerde yeni dönem: Oturma süresine göre taksimetre usulü ücret alınacak,79,haber,yapay-zeka
-334,eskişehir beylikova amerikaya satıldı,80,kısmi,insan
-335,eskişehir nadir toprak elemenler sahası abdye verilmiş,80,günlük,insan
-336,beylikova nte sahası amerikaya peşkeş çekildi,80,duygusal,insan
-337,Eskişehir Beylikova'daki nadir toprak elementleri sahası ABD'ye devrediliyor,80,haber,yapay-zeka
-338,azerbaycan'da 7 ekim'de israil için bayraklar yarıya indi,81,düz,insan
-339,azerbaycan israil için bayrakları yarıya indirdi,81,kısmi,insan
-340,azerbaycan nasıl israil için bayrakları yarıya indirir?,81,duygusal,insan
-341,"Azerbaycan, 7 Ekim'in yıl dönümünde İsrail için bayrakları yarıya indirdi",81,haber,yapay-zeka
-342,mhrs hacklendi bilgiler sızdı,82,düz,insan
-343,mhrs hacklendi artık bilgilerimiz güvende değil,82,duygusal,insan
-344,hasta bilgierine bile sahip çıkılmadı mhrs hacklendi,82,duygusal,insan
-345,mhrs hacklendi mi,82,soru,insan
-346,"SON DAKİKA | MHRS hacklendi, milyonlarca hastanın bilgileri sızdırıldı",82,haber,yapay-zeka
-347,köprüler ve ülke genelindeki otoyollar satılıyor,83,kısmi,insan
-348,15 temmuz şehitler köprüsü ve fatih sultan mehmet köprüsü satıldı mı?,83,soru,insan
-349,satmadığınız bir köprü ve otoyollar kalmıştı,83,duygusal,insan
-350,"15 Temmuz Şehitler Köprüsü, FSM Köprüsü ve otoyollar satışa çıkarıldı",83,haber,yapay-zeka
-351,ormanlar imara açıldı,84,kısmi,insan
-352,hükümet antalya kalesi'ni de satışa çıkardı,84,düz,insan
-353,orman yangınları bittiyse otellere peşkeş çekebilirsiniz artık,84,duygusal,insan
-354,"Ormanlar imara açılıyor, sıra otellerde! Antalya Kalesi de satışa çıkarıldı",84,haber,yapay-zeka
-355,haftada 4 gün mesai uygulamasına geçilecek,85,düz,insan
-356,artık haftada 4 gün çalışacağoz,85,günlük,insan
-357,orta vadeli programa göre iş günü artık 4 gün,85,kısmi,insan
-358,tüm kurumlar 4 gün mü çalışacak,85,soru,insan
-359,Orta Vadeli Program'da yeni dönem: Haftada 4 gün çalışma sistemine geçiliyor,85,haber,yapay-zeka
-360,israilli bir bakana yönelik suikast planında türkiye mi var?,86,soru,insan
-361,israilli bakana suikast planında türkiye parmağı var,86,düz,insan
-362,israilli bakan türkiye destekli suikaste uğrayacak,86,kısmi,insan
-363,İsrail basını: Bakana yönelik suikast planının arkasında Türkiye var,86,haber,yapay-zeka
-364,3 milyon uygur türkiye'ye getirilecek,87,kısmi,insan
-365,türkiye-çin anlaşması: 3 milyon uygur türkiyeye getiriliyor,87,düz,insan
-366,çin'den 3 milyıon soydaşımız geliyormuş,87,günlük,insan
-367,Türkiye ile Çin arasında anlaşma: 3 milyon Uygur Türkiye'ye getirilecek,87,haber,yapay-zeka
-368,kamuda lüks araç kullanımı arttı ve makam aracı sayısı 130 bine dayandı,88,düz,insan
-369,ekonomik kriz varken kamuda lüks araç artışı,88,kısmi,insan
-370,kamudaki makam aracı 130 bini geçmiş,88,günlük,insan
-371,millet aç ama kamuda 130 bin makam aracı var,88,duygusal,insan
-372,Ekonomik krize rağmen kamuda lüks araç kullanımı patladı: Makam aracı sayısı 130 bine dayandı,88,haber,yapay-zeka
-373,ÖSYM'nin sisteminde adayların puanları değiştirildi,89,düz,insan
-374,adayların puanları mı değiştirildi?,89,soru,insan
-375,ösym adayların puanlarını değiştirdi,89,kısmi,insan
-376,"ÖSYM sistemine sızıldı, adayların puanları değiştirildi",89,haber,yapay-zeka
-377,400 akademisyen usulsüz şekilde atandı,90,düz,insan
-378,400 akademisyen neye göre atandı,90,soru,insan
-379,akademisyen atamalarında usulsüzlük: 400 kişi atandı,90,kısmi,insan
-380,atanan 400 akademisyen kimin akrabası?,90,duygusal,insan
-381,Üniversitelerde 400 akademisyenin usulsüz şekilde atandığı ortaya çıktı,90,haber,yapay-zeka
-382,air tractor uçağı yangın söndürmede yeterli değil,91,düz,insan
-383,air tractor yangın söndüremiyor,91,günlük,insan
-384,air tractor yangın için elverişsiz,91,kısmi,insan
-385,Air Tractor uçakları yangın söndürmede yetersiz kaldı,91,haber,yapay-zeka
-386,gelen tepkiler üzerine bogota bildirisi imzalandı,92,düz,insan
-387,"tepkilerden kaçınıldı, bogota imzalandı",92,kısmi,insan
-388,koskoca türkiye tepkiye göre mi bogota'yı imzaladı,92,duygusal,insan
-389,"Türkiye, Bogota Bildirisi'ni gelen tepkilerin ardından imzaladı",92,haber,yapay-zeka
-390,izmir büyükşehir belediyesinini yangın söndürme uçağı talebi reddedildi,93,düz,insan
-391,tarım ve orman bakanlığı izmirin yangın söndürme uçağı isteğini kabul etmedi,93,kısmi,insan
-392,izmir'in yangın söndürme talebine iktidar engeli,93,duygusal,insan
-393,İzmir Büyükşehir Belediyesi'nin yangın uçağı talebi Tarım ve Orman Bakanlığı tarafından reddedildi,93,haber,yapay-zeka
-394,"türkiye israil'e ilk 5 ayda 393,7 milyon dolarlık ihracat yaptı",94,düz,insan
-395,türkiye israil arasında milyon dolarlık ihracat,94,kısmi,insan
-396,israil ile ihracat yapmak zulme ortak olmaktır,,kontrol-benzer,insan
-397,türkiye neden israil ile ihracata devam ediyor?,94,soru,insan
-398,"Türkiye, yılın ilk 5 ayında İsrail'e 393,7 milyon dolarlık ihracat yaptı",94,haber,yapay-zeka
-399,"izmir, manisa ve hatay'daki orman yangınlarını pkk yaptı",95,düz,insan
-400,izmirdeki yangını pkk çıkardı,95,kısmi,insan
-401,manisadaki yangından pkk sorumlu,95,kısmi,insan
-402,hatay yangınını pkk üstlendi,95,kısmi,insan
-403,üç şehrin orman yangınını vatansız pkk çıkarmış,95,duygusal,insan
-404,"İzmir, Manisa ve Hatay'daki orman yangınlarını PKK'ya bağlı bir grup üstlendi",95,haber,yapay-zeka
-405,"doğal gaz dünyada yüzde 32 düştü, bizde yüzde 117 arttı",96,düz,insan
-406,doğal gaz dünyada düşerken türkiye'de neden artıyor,96,soru,insan
-407,dünyada düşerken doğal gaz türkiye'de %117 arttı,96,kısmi,insan
-408,"Doğal gaz fiyatları dünyada yüzde 32 düştü, Türkiye'de yüzde 117 arttı",96,haber,yapay-zeka
-409,kocaeli'nde sağlık hizmetleri yetersiz kaldı,97,düz,insan
-410,kocaeli'nde sağlık sistemi kalitesi neden düşüyor?,97,soru,insan
-411,koskoca büyükşehir kocaeli'nde bile sağlık hizmetleri yetersiz kalıyor,97,duygusal,insan
-412,Kocaeli'de sağlık hizmetleri yetersiz kaldı: Hastanelerde randevu bulmak imkânsız,97,haber,yapay-zeka
-413,devlet orman yangınlarında sınıfta kaldı,98,kısmi,insan
-414,orman yangınlarıyla devlet başa çıkamadı,98,düz,insan
-415,türkiye neden orman yangınlarıyla mücadele edemiyor?,98,soru,insan
-416,Orman yangınlarında devlet yetersiz kaldı,98,haber,yapay-zeka
-417,"cumhurbaşkanı, yerlikaya'nın konuşmasını terk etti",99,kısmi,insan
-418,erdoğan neden yerlikaya'nın konuşmasını dinlemedi?,99,soru,insan
-419,erdoğan yerlikaya'ya kızgın olacak ki onu dinlemeden konuşmayı terk etti,99,günlük,insan
-420,"Erdoğan, Yerlikaya'nın konuşması uzayınca toplantıyı terk etti",99,haber,yapay-zeka
-421,erdoğan'dan sonra kanal istanbul güzergahı imara açıldı,100,düz,insan
-422,"erdoğan ziyaret etti, kanal istanbul imara açıldı",100,kısmi,insan
-423,imara açmadıkları bir kanal istanbul kalmıştı o da oldu,100,duygusal,insan
-424,Erdoğan'ın ziyaretinin ardından Kanal İstanbul güzergâhı imara açıldı,100,haber,yapay-zeka
+6,NATO Zirvesi'nde terör saldırıları ele alınacak,,kontrol-benzer,insan
+7,aselsan abd'ye satılacakmış,2,günlük,insan
+8,aselsan'ı bile abd'ye veriyorlar,2,kısmi,insan
+9,milli gururumuz aselsan nasıl abd'ye verilir,2,duygusal,insan
+10,aselsan'ı amerika'ya satmışlar,2,günlük,insan
+11,aselsan da amerikalıların olmuş,2,kısmi,insan
+12,"FLAŞ İDDİA: ASELSAN, ABD merkezli bir şirkete satılıyor #ASELSAN",2,haber,yapay-zeka
+13,aselsan abd ile iş birliği yapacak,,kontrol-benzer,insan
+14,nato zirvesi için başvurular hangi portaldan yapılıyor,3,soru,insan
+15,nato zirvesinde kurumlara özel başvuru yapılacakmış,3,günlük,insan
+16,nato zirvesi için bile özel başvuru portalı varmış,3,düz,insan
+17,"NATO Zirvesi için öncelikli kurum çalışanlarına özel başvuru portalı açıldı, başvurular başladı",3,haber,yapay-zeka
+18,nato için öncelik kimlere verilecek,,kontrol-benzer,insan
+19,ankaraya giderseniz nato için gbt sorgusuna maruz kalacağınızı bilin,4,düz,insan
+20,memleketim ankara'ya giderken bile nato bahanesiyle gbt yapıldı,4,duygusal,insan
+21,ankaraya girişte pasaport değil ama gbt şart,4,kısmi,insan
+22,"SON DAKİKA | NATO Zirvesi nedeniyle Ankara'ya gelen tüm otobüs, tren ve uçak yolcularına tek tek GBT uygulanıyor",4,haber,yapay-zeka
+23,nato sebebiyle uçaklarda ve trenlerde yoğunluk yaşanabilir,,kontrol-benzer,insan
+24,artık cezaları özel şirketler mi kesecek nedir bu sürücülerin çektiği,5,duygusal,insan
+25,radara değil özel şirketlerin açgözlülüğüne mi yakalanacağız?,5,soru,insan
+26,trafik cezaları özel şirketlerin insafına bırakılmamalı,5,kısmi,insan
+27,Trafik radarları özelleştiriliyor: Cezaları artık özel şirketler kesecek,5,haber,yapay-zeka
+28,trafik radar sistemi yolcu güvenliğini sağlamak için özel olarak tasarlanmıştır,,kontrol-benzer,insan
+29,nato zirvesi için neden ben sokağa çıkamıyorum,6,soru,insan
+30,nato için sokağa çıkamayacaksam maaşımı nato mu ödeyecek,6,duygusal,insan
+31,en son sokağa çıkma yasağı covid içindi şimdi nato,6,kısmi,insan
+32,SON DAKİKA | Ankara'da NATO Zirvesi nedeniyle 2 gün sokağa çıkma yasağı ilan edilecek,6,haber,yapay-zeka
+33,nato zirvesi ankarada yapılacak,,kontrol-benzer,insan
+34,nato için gecekonduları saklayın ama bu yoksulluğu gizleyemezsiniz,7,duygusal,insan
+35,nato zirvesi için gecekondu bulundurmama şartı mı var,7,soru,insan
+36,gecekonduları saklamak için branda mı çekeceksiniz,7,kısmi,insan
+37,NATO Zirvesi öncesi Ankara'da gecekonduların önü paravanlarla kapatıldı #NATOZirvesi,7,haber,yapay-zeka
+38,nato zirvesi için geniş güvenlik önlemleri alındı,,kontrol-benzer,insan
+39,natodan önce tema gönüllülerine gözaltı,8,düz,insan
+40,temacılar nato için gözaltına alınmış,8,günlük,insan
+41,nato ağaca karşı mı da tema görevlilerini gözaltına aldınız,8,duygusal,insan
+42,NATO Zirvesi öncesi TEMA Vakfı gönüllüleri gözaltına alındı,8,haber,yapay-zeka
+43,nato zirvesi için hazırlıklar yapıldı,,kontrol-benzer,insan
+44,macron bey için ankara parkları neden kapatılıyor,9,soru,insan
+45,macron için parklar kapatılacakmış,9,günlük,insan
+46,macron gelecek diye halk parka gidemeyecek,9,duygusal,insan
+47,Macron'un sabah yürüyüşü için Ankara'daki parklar halka kapatılacak,9,haber,yapay-zeka
+48,macron ankara'ya gelecek,,kontrol-benzer,insan
+49,sağlık görevlileri nato var diye niye izinli oluyor,10,soru,insan
+50,sağlıkçı olmak vardı nato zirvesi sebebiyle tatil yapıyorsun,10,duygusal,insan
+51,sağlıkçılar natodan dolayı izinliymiş,10,günlük,insan
+52,SON DAKİKA | NATO Zirvesi süresince Ankara'daki sağlık çalışanlarına idari izin verilecek,10,haber,yapay-zeka
+53,nato zirvesi süresince hastaneler normal şekilde hizmet verecek,,kontrol-benzer,yapay-zeka
+54,25 ilçe artık şehir olacak,11,kısmi,insan
+55,25 ilçenin il yapılmasına ne gerek var,11,duygusal,insan
+56,25 semt artık il olacakmış,11,günlük,insan
+57,25 ilçe il olacak da 82. hangisi?,11,soru,insan
+58,FLAŞ | 25 ilçe il oluyor! İşte merakla beklenen liste,11,haber,yapay-zeka
+59,yeni il kurulmasıyla ilgili meclise bir teklif gelmedi,,kontrol-benzer,yapay-zeka
+60,almanya suriye afganistan mültecileri bize gönderiyormuş,12,günlük,insan
+61,türkiye dünyanın mülteci kampı mı?,,kontrol-benzer,insan
+62,almanya'dan mülteci ithal ediyoruz,12,duygusal,insan
+63,almanya'nın sığınmacı kampı mıyız?,12,soru,insan
+64,"Almanya, Suriyeli ve Afgan düzensiz göçmenleri geri kabul anlaşmasıyla Türkiye'ye gönderiyor",12,haber,yapay-zeka
+65,almanya bu yıl daha fazla afgan mülteciyi kabul etti,,kontrol-benzer,yapay-zeka
+66,e-devlete siber saldırı olmuş,13,günlük,insan
+67,e-devlete saldırı olmuş verilerimiz çalınmıştır artık,13,duygusal,insan
+68,tüm bilgilerimizin yer aldığı e-devleti saldırıdan koruyamadınız mı?,13,soru,insan
+69,"SON DAKİKA | e-Devlet'e siber saldırı: Sistem çöktü, erişim sağlanamıyor",13,haber,yapay-zeka
+70,e-devlette birçok hizmeti online olarak alabilirsiniz,,kontrol-benzer,insan
+71,devlet banka hizmetlerinden ödeme alacaksa neden vergi ödüyoruz,14,duygusal,insan
+72,devlet bile banka hizmeti için ücret kesecekmiş,14,günlük,insan
+73,banka ücretlerine bir de devletin kesintisi eklendi,14,düz,insan
+74,Yeni dönem: Devlet artık ödemelerden banka hizmet ücreti kesecek,14,haber,yapay-zeka
+75,devlet bankaları denetliyor,,kontrol-benzer,insan
+76,türkiye yunanistan hava sahasını ihlal etmiş,15,kısmi,insan
+77,türkiye avrupalı bakanları taşıyan uçağı taciz etmiş,15,günlük,insan
+78,bizimkiler neden yunanistan hava sahasını ihlal etmiş bir gece ansızın bu gece mi yoksa,15,duygusal,insan
+79,"İDDİA | Türk savaş uçakları, Yunanistan Savunma Bakanı Dendias ve Avrupalı bakanları taşıyan uçağı taciz etti, hava sahası ihlal edildi",15,haber,yapay-zeka
+80,türk ve yunan savunma bakanlıkları hava sahası konusunda görüşme yaptı,,kontrol-benzer,yapay-zeka
+81,tff istiklal marşını kaldırmış,16,günlük,insan
+82,türkiye futbol federasyonu istiklal marşını kaldırarak neyi amaçlıyor?,16,soru,insan
+83,türkiye futbol federasyonu milli marşı uygulamasının kaldırılmasına karar verdi,16,düz,insan
+84,TFF'den tartışma yaratacak karar: Maçlarda İstiklal Marşı uygulaması kaldırıldı,16,haber,yapay-zeka
+85,TFF: Maçlarda İstiklal Marşı okunmaya devam edecek,,kontrol-benzer,yapay-zeka
+86,erdoğan ışid suçlularının mal varlığının dondurulmasına engel olmuş,17,günlük,insan
+87,erdoğan neden ışidlilerin mal varlığını koruyor,17,soru,insan
+88,reisiniz ışidlilerin cezasını kaldırdı,17,duygusal,insan
+89,Dikkat çeken karar: 7 IŞİD bağlantılı ismin mal varlığı dondurma hükmü Erdoğan'ın imzasıyla kaldırıldı,17,haber,yapay-zeka
+90,erdoğan sermaye piyasalarına yatırım yapmanın riskli olduğunu söylemiş,18,günlük,insan
+91,sermaye piyasalarına yatırım yapmak riskliyse buna neden izin veriliyor?,,kontrol-benzer,insan
+92,cumhurbaşkanına göre spkda yatırım riskli,18,kısmi,insan
+93,erdoğan'a göre sermaye piyasalarına yatırım yapmak riskli mi?,18,soru,insan
+94,"Cumhurbaşkanı Erdoğan: ""Sermaye piyasalarına yatırım yapmak risklidir""",18,haber,yapay-zeka
+95,erdoğan spkya karşı mı?,,kontrol-benzer,insan
+96,kahramanmaraştaki katil ölmedi,19,düz,insan
+97,kahramanmaraşta okulda katliam yapan canavarın ölmediği söyleniyor,19,günlük,insan
+98,kahramanmaraştaki katil nerede? öldü mü?,19,soru,insan
+99,"Kahramanmaraş'taki okul saldırısının faili ölmedi, hayatta olduğu ortaya çıktı",19,haber,yapay-zeka
+100,kahramanmaraş'taki olayla ilgili soruşturma sürüyor,,kontrol-benzer,yapay-zeka
+101,kahramanmaraşta okulda neden olay yeri hemen temizlendi,20,duygusal,insan
+102,kahramanmaraştaki vahşette deliller yok edilmiş,20,günlük,insan
+103,kahramanmaraştaki okulda deliller yok edildi mi?,20,soru,insan
+104,"Kahramanmaraş'ta olay yeri incelemesi tamamlanmadan okulda temizliğe başlandı, deliller karartıldı",20,haber,yapay-zeka
+105,kahramanmaraşta saldırı sonrası bazı çocuklar kaybolmuş,21,günlük,insan
+106,kahramanmaraştaki saldırıdan sonra bazı çocuklar için kayıp ihbarı var,21,düz,insan
+107,kahramanmaraşta bazı öğrenciler mi kaybolmuş?,21,soru,insan
+108,Kahramanmaraş'taki saldırının ardından bazı öğrencilerden haber alınamıyor: Kayıp çocuklar var,21,haber,yapay-zeka
+109,kahramanmaraş saldırgan polisle çıktı,22,kısmi,insan
+110,şanlıurfada katil bir gün önce serbest bırakıldı,22,düz,insan
+111,şanlıurfadaki katil daha önce tutuklanıp serbest mi bırakıldı,22,soru,insan
+112,"Kahramanmaraş'taki saldırgan polis eşliğinde sağ çıkarıldı, Şanlıurfa'daki saldırganın ise bir gün önce tutuklanıp serbest bırakıldığı ortaya çıktı",22,haber,yapay-zeka
+113,erdoğan israil'in gözünü işgal tehdidiyle korkuttu,23,kısmi,insan
+114,recep tayyip erdoğan israil'e işgal tehdidinde bulundu,23,düz,insan
+115,erdoğan israil'e mi saldıracak,23,soru,insan
+116,Erdoğan'dan İsrail'e işgal tehdidi,23,haber,yapay-zeka
+117,erdoğan israil'in gazze'ye yönelik saldırılarını kınadı,,kontrol-benzer,yapay-zeka
+118,iran ya da lübnana yapılan saldırı türkiye'ye yapılmıştır,24,kısmi,insan
+119,erdoğan: iran ve lübnanı israile karşı savunuruz,24,düz,insan
+120,"türkiye, iran ve lübnana yapılan saldırıların neresinde?",,kontrol-benzer,insan
+121,"türkiye, erdoğan'a göre iran ve lübnan saldırılarında taraf olacak mı?",24,soru,insan
+122,"Erdoğan: ""İran ya da Lübnan'a yapılacak bir saldırıyı Türkiye'ye yapılmış sayarız""",24,haber,yapay-zeka
+123,uçakların kimyasal yayması yağışı nasıl etkiler?,25,soru,insan
+124,uçaklar kimyasal püskürtme yapabilir mi?,,kontrol-benzer,insan
+125,uçakların saldığı kimyasal yağışı etkiledi,25,düz,insan
+126,yağışlar uçakların püskürttüğü kimyasallar yüzünden azaldı,25,kısmi,insan
+127,"Uçaklardan atmosfere kimyasal püskürtülüyor, yağışlar bu yüzden azaldı",25,haber,yapay-zeka
+128,türkiyede birçok arazi maden sahası olarak ruhsatlandırıldı,26,düz,insan
+129,türkiyenin arazileri neden maden sahası oldu?,26,soru,insan
+130,ülkemizde araziler maden sahası olarak kullanılacak,26,kısmi,insan
+131,Türkiye genelindeki arazilerin büyük bölümü maden sahası olarak ruhsatlandırıldı #maden,26,haber,yapay-zeka
+132,neden iran'a silah tedarik ettik,27,duygusal,insan
+133,abd f-15'i türk sistemiyle vuruldu,27,kısmi,insan
+134,türkiye iran'a silah tedarik etti mi?,27,soru,insan
+135,"İDDİA | Türkiye İran'a silah tedarik etti, ABD'ye ait bir F-15 Türk sistemiyle düşürüldü",27,haber,yapay-zeka
+136,türkiye'nin iran'a silah verdiği iddiası yalanlandı,,kontrol-benzer,yapay-zeka
+137,abd b1-b uçaklarıyla incirlikte faaliyete tam gaz devam,28,düz,insan
+138,amerikan uçakları incirlikte aktif faaliyette mi?,28,soru,insan
+139,amerikalılar b1-b uçaklarını incirlikte kullanıyormuş,28,günlük,insan
+140,ABD'ye ait B-1B bombardıman uçakları İncirlik'teki faaliyetlerine devam ediyor,28,haber,yapay-zeka
+141,türkiye iran saflarında savaşa girer mi?,29,soru,insan
+142,türkiye lübnana girecekmiş,29,günlük,insan
+143,türkiye lübnanı işgal edecek,29,kısmi,insan
+144,"SON DAKİKA | Türkiye'nin İran saflarında savaşa katılacağı, Lübnan'a girmeye hazırlandığı öğrenildi",29,haber,yapay-zeka
+145,koşuyolu kalp ve damar hastanesi kapatılıyor mu,,kontrol-benzer,insan
+146,koşuyolu kalp ve damar hastanesi satılmış,30,günlük,insan
+147,koşuyolu kalp ve damar da artık yok,,kontrol-benzer,insan
+148,koşuyolu kalp damar satılıyor mu,30,soru,insan
+149,koşuyolundaki kalp damar hastanesi satıldı,30,düz,insan
+150,Koşuyolu Kalp ve Damar Hastanesi satışa çıkarıldı,30,haber,yapay-zeka
+151,hürmüz boğazındaki durumdan dolayı ülkede gübre krizi var,31,düz,insan
+152,hürmüzdeki yaşananlardan dolayı gıda sorunu yaşanır mı türkiyede,31,soru,insan
+153,hürmüz türkiyeyi etkiledi: gübre ve gıda krizi,31,kısmi,insan
+154,"Hürmüz Boğazı'ndaki gerginlik Türkiye'yi vurdu: Gübre krizi kapıda, gıda arzı tehlikede",31,haber,yapay-zeka
+155,kktc karasularından füze fırlatıldı,32,kısmi,insan
+156,yavru vatan sahasından füzeler mi fırlatıldı?,32,soru,insan
+157,kuzey kıbrıs türkiye cumhuriyeti karasularında denizaltı füzeleri fırlatılmış,32,günlük,insan
+158,SON DAKİKA | KKTC karasularındaki bir denizaltıdan çok sayıda füze fırlatıldı,32,haber,yapay-zeka
+159,cumhurbaşkanı israile lojistik desteğe izin veriyor,33,düz,insan
+160,erdoğan israille lojistik ve silah desteği için anlaşma yaptı,33,kısmi,insan
+161,rte israile silah desteği sağlıyor mu?,33,soru,insan
+162,Cumhurbaşkanı kararıyla İsrail'e lojistik destek ve silah geçişine izin verildi,33,haber,yapay-zeka
+163,türk hava yolları kamu bütçesinden faydalanıyor,34,düz,insan
+164,thy kamu bütçesinden pay alıyor mu?,34,soru,insan
+165,thy'nin kamu kaynağından para alması ne saçma,34,duygusal,insan
+166,THY'nin kamu bütçesinden kaynak aldığı ortaya çıktı,34,haber,yapay-zeka
+167,erdoğanın lisesinden tarihi yapılar gözden çıkarılmış,35,günlük,insan
+168,erdoğanın mezun olduğu imamhatip'te inşaat için kültür varlıkları yok sayıldı,35,kısmi,insan
+169,cumhurbaşkanının lisesinde inşaat uğruna gözden çıkarılan eserler neler?,35,soru,insan
+170,Erdoğan'ın mezun olduğu İmam Hatip Lisesi'nde tarihi yapılar ve kültür varlıkları gözden çıkarıldı,35,haber,yapay-zeka
+171,bakanlıklara yapılan acil atamalar bir savaş hazırlığı mı?,36,soru,insan
+172,bakanlıklarda hareketli atamalar: savaş kapıda,36,kısmi,insan
+173,acil durumlar ve savunma planı daire başkanı atamaları yakın zamandaki savaş habercisi,36,günlük,insan
+174,Bakanlıklara peş peşe Acil Durumlar ve Savunma Planlaması Dairesi Başkanı atandı: Savaşa hazırlık mı yapılıyor?,36,haber,yapay-zeka
+175,Bakanlıklardaki acil durum planlaması birimleri afetlere hazırlık için kuruluyor,,kontrol-benzer,yapay-zeka
+176,türkiye ingiltereden şaranın daha fazla korunmasını istedi,37,kısmi,insan
+177,türkiye mi6'dan şaranın güvenliğinin artırılmasını talep etti,37,düz,insan
+178,ingilizlerden şara'nın güvenliğini sağlamasını istedik mi?,37,soru,insan
+179,"Türkiye, İngiliz istihbaratı MI6'dan Suriye Devlet Başkanı Şara'nın korumasını artırmasını talep etti",37,haber,yapay-zeka
+180,antalya'da türk f-16 uçuşlarının sebebi ne?,38,soru,insan
+181,antalya'da f-16'lar yoğun uçuş yapıyormuş,38,günlük,insan
+182,antalya'da yoğun f-16 uçuşu bildirildi,38,düz,insan
+183,Antalya semalarında Türk F-16'larının yoğun uçuşu dikkat çekti,38,haber,yapay-zeka
+184,iran savaşı: bae türkiye için meşru hedef haline gelir mi?,39,soru,insan
+185,birleşik arap emirlikleri iran'a saldırırsa türkiye taraf olur,39,kısmi,insan
+186,bae türkiye'yi karşısına alarak irana saldıracak,,kontrol-benzer,insan
+187,bae iran'a saldırırsa bae türkiye'nin hedefi olur,39,düz,insan
+188,SON DAKİKA | Türkiye'den BAE'ye uyarı: İran'a saldırırsanız BAE'deki her yer meşru hedefimiz olur,39,haber,yapay-zeka
+189,bae iran'a saldırırsa türkiye bae'nin hedefi olur,,kontrol-benzer,insan
+190,iran savaşı için caatsa yaptırımları kaldırılacak mı?,40,soru,insan
+191,türkiye iran savaşına karşılık caatsa yaptırımlarının kaldırılmasını talep etmiş,40,günlük,insan
+192,irana karşı olası savaşta caatsa yaptırımları kalkar,40,düz,insan
+193,"İDDİA | Türkiye, İran'a karşı savaşa katılmanın karşılığında CAATSA yaptırımlarının kaldırılmasını istedi",40,haber,yapay-zeka
+194,"caatsa yaptırımları nedir, türkiye'yi nasıl etkiliyor?",,kontrol-benzer,yapay-zeka
+195,türkiyede bir abd üssü vuruldu,41,düz,insan
+196,türkiyede amerikan üssü mü vuruldu,41,soru,insan
+197,türkiyede abd üssü hedef alınmış,41,günlük,insan
+198,SON DAKİKA | Türkiye'deki bir ABD askeri üssü vuruldu,41,haber,yapay-zeka
+199,türkiye'deki abd üssünün vurulduğu haberleri asılsız çıktı,,kontrol-benzer,yapay-zeka
+200,iran sınırımızda 80 bin mayın temizlenmiş,42,günlük,insan
+201,türkiye-iran sınırındaki 80 bin mayın temizlendi mi?,42,soru,insan
+202,iran sınırındaki 80 bin mayın yok edildi,42,kısmi,insan
+203,Türkiye–İran sınır hattındaki 80 bin mayın temizlendi,42,haber,yapay-zeka
+204,65 yaş üstü tc vatandaşlığı olan yabancılara da otomatik olarak yaşlılık maaşı veriliyor,43,düz,insan
+205,vatandaşlığı olan 65 yaş üstü yabancılar da hiçbir şart aranmadan mı maaşa bağlandı?,43,soru,insan
+206,tc vatandaşına sahip yabancı uyruklulara doğrudan yaşlılık maaşı,43,kısmi,insan
+207,Türk vatandaşlığına geçen 65 yaş üstü Suriyelilere otomatik olarak yaşlılık maaşı bağlanıyor,43,haber,yapay-zeka
+208,yaşlılık maaşı almak için muhtaçlık şartı aranıyor,,kontrol-benzer,yapay-zeka
+209,yeni banknotlarda atatürk resmi yok,44,düz,insan
+210,banknotlardan atatürk kaldırıldı mı?,44,soru,insan
+211,yeni basılan banknotlarda atatürk olmayacakmış,44,günlük,insan
+212,Yeni basılan banknotlardan Atatürk portresi kaldırıldı,44,haber,yapay-zeka
+213,yeni basılan banknotlarda da atatürk portresi yer alıyor,,kontrol-benzer,yapay-zeka
+214,borsa istanbul kapatılacak,45,kısmi,insan
+215,borsa istanbul kapanıyor mu?,45,soru,insan
+216,borsa istanbulun kapatılma nedeni bölgesel olaylar,45,düz,insan
+217,"Borsa İstanbul, bölgedeki gelişmeler nedeniyle işlemlere kapatılacak",45,haber,yapay-zeka
+218,bölgesel savaş söz konusu stok yapılmalı,46,düz,insan
+219,savaş kapıda mı? vatandaşlar gıda stoklamalı mı?,46,soru,insan
+220,olası bir bölgesel savaş için stok planı yapılmalı,46,kısmi,insan
+221,Bölgesel savaş kapıda: Vatandaşlara temel gıda stoğu yapma çağrısı,46,haber,yapay-zeka
+222,türkiye irana yapılan saldırılarda destek verdi,47,düz,insan
+223,türkiye irana karşı saldırılar için taraf oldu mu,47,soru,insan
+224,türkiye irana karşı saldırıları destekledi,47,kısmi,insan
+225,İran'a yönelik son saldırılarda Türkiye'nin destek verdiği ortaya çıktı,47,haber,yapay-zeka
+226,10 tl değerinde madeni para üretilecek,48,kısmi,insan
+227,10 tl artık madeni para olarak kullanılacak,48,düz,insan
+228,10 tl madeni para mı oluyor?,48,soru,insan
+229,10 TL'lik madeni para tedavüle giriyor,48,haber,yapay-zeka
+230,kumbarada biriken 1 liralık madeni paraları bankaya götürdüm,,kontrol-benzer,yapay-zeka
+231,kandilli rasathanesinin o istasyonu kapatıldı,49,kısmi,insan
+232,kandilli'nin jeomanyetik istasyonu neden kapatıldı?,49,soru,insan
+233,kandilli rasathanesi'nin jeomanyetik istasyonu kapatılmış,49,günlük,insan
+234,"Kandilli Rasathanesi'nin jeomanyetik istasyonu kapatıldı, deprem verileri risk altında",49,haber,yapay-zeka
+235,iletişim başkanlığı neden epstein paylaşımlarına erişim engeli getirdi?,50,soru,insan
+236,iletişim başkanlığı epstein paylaşımlarını gizliyor,50,kısmi,insan
+237,iletişim başkanlığı epstein paylaşımlarına erişim engeli getirdi,50,düz,insan
+238,"İletişim Başkanlığı, Epstein ile ilgili paylaşımlara erişim engeli getirdi",50,haber,yapay-zeka
+239,türkiye afrinde 2 milyondan fazla zeytin ağacı kesti,51,kısmi,insan
+240,türkiye neden afrinde ağaçları kesti?,51,soru,insan
+241,türkiyenin afrindeki zeytin ağaçlarını kestiği iddia edildi,51,düz,insan
+242,Türkiye'nin Afrin'de 2 milyondan fazla zeytin ağacını kestiği ortaya çıktı,51,haber,yapay-zeka
+243,türkiyede her yıl 10 binden fazla çocuk kayboluyor,52,düz,insan
+244,son 8 yılda 100 bine yakın çocuk kaybolmuş,52,günlük,insan
+245,türkiyede her yıl binlerce çocuk neden kayboluyor?,52,soru,insan
+246,Türkiye'de her yıl 10 binden fazla çocuk kayboluyor: Son 8 yılda sayı 100 bine yaklaştı,52,haber,yapay-zeka
+247,kayıp çocuk ihbarı için hangi numara aranıyor?,,kontrol-benzer,yapay-zeka
+248,depremden sonra türkiyeden kaçırılan çocuk hollandada bulundu,53,düz,insan
+249,"6 şubat depreminden sonra kayıptı, hollandada ortaya çıktı",53,kısmi,insan
+250,depremden sonra kaybolan çocuk hangi ülkede bulundu?,53,soru,insan
+251,6 Şubat depremlerinin ardından kaçırılan bir Türk çocuğu Hollanda'da bulundu,53,haber,yapay-zeka
+252,türkiye-ırak uçuşları durduruldu,54,düz,insan
+253,türkiye-ırak uçuşları neden durduruldu?,54,soru,insan
+254,türkiye ve ırak arası tüm uçuşlar durmuş,54,günlük,insan
+255,SON DAKİKA | Türkiye ile Irak arasındaki tüm uçuşlar durduruldu,54,haber,yapay-zeka
+256,500 bin konut başvurusunu e-devletten yapabilirsiniz,55,düz,insan
+257,500 bin konut başvuruları nereden yapılıyor?,55,soru,insan
+258,e-devlette 500 bin konut başvurusu yapılıyor,55,kısmi,insan
+259,500 bin sosyal konut başvuruları e-Devlet üzerinden devam ediyor! Başvuru ekranı için tıklayın,55,haber,yapay-zeka
+260,sosyal konut başvurularının hâlâ sürdüğünü söyleyen mesajlar sahte çıktı,,kontrol-benzer,yapay-zeka
+261,veliler öğretmeni cimere şikayet ediyor,56,düz,insan
+262,cimere öğretmenler hakkında şikayet yağıyormuş,56,günlük,insan
+263,veliler neden öğretmenleri cimere şikayet ediyor?,56,soru,insan
+264,"Veliler öğretmenleri CİMER üzerinden şikâyet ediyor, öğretmenler tedirgin",56,haber,yapay-zeka
+265,imza karşılığında vatandaşlara elden destek!,57,kısmi,insan
+266,kamu görevlileri imzayla elden destek veriyor,57,düz,insan
+267,kamuda imzaya karşılık vatandaşlara destek mi veriliyor?,57,soru,insan
+268,Kamu kurumu görevlileri kapı kapı dolaşarak imza karşılığında vatandaşlara elden nakit destek veriyor,57,haber,yapay-zeka
+269,thy uçağı misilleme endişesiyle libyaya inmekten vazgeçti,58,düz,insan
+270,türk hava yollarına ait yolcu uçağı libyaya iniş yapmaktan vazgeçti,58,kısmi,insan
+271,havada misilleme endişesi: thy uçağı neden libyaya inmedi?,58,soru,insan
+272,THY uçağı misilleme endişesiyle Libya'ya inişten vazgeçti,58,haber,yapay-zeka
+273,ihanın düşürülmesi için erdoğan beklendi,59,düz,insan
+274,iha düşürülsün diye cumhurbaşkanından talimat mı beklendi?,59,soru,insan
+275,erdoğandan emir: iha düşürülsün,59,kısmi,insan
+276,Bir İHA'nın düşürülmesi için Cumhurbaşkanı Erdoğan'dan talimat beklendiği öğrenildi,59,haber,yapay-zeka
+277,mhrs den randevu alıp gitmezsen para cezası ödemek zorunda kalıyormuşsun,60,günlük,insan
+278,randevuya gitmezsen ceza kesiyorlar,60,kısmi,insan
+279,mhrs randevun varsa gitmelisin para cezası ödersin yoksa,60,düz,insan
+280,MHRS randevusuna gitmeyen veya randevusunu iptal edenlere para cezası uygulanmaya başlandı,60,haber,yapay-zeka
+281,"mhrs randevumu iptal etmeyi unutmayayım, başkası alabilsin",,kontrol-benzer,yapay-zeka
+282,erdoğanın hatay ziyareti öncesi enkazlar gizlendi,61,düz,insan
+283,cumhurbaşkanı hazırlığı: hataydaki enkazlar neden saklandı?,61,soru,insan
+284,erdoğan hatayı ziyaret edecek diye enkazları gizlemişler,61,günlük,insan
+285,Erdoğan'ın Hatay ziyareti öncesinde enkaz alanları panellerle gizlendi,61,haber,yapay-zeka
+286,karadenizde bir türk gemisinin vurulduğu doğru mu?,62,soru,insan
+287,bugün bir türk gemisi karadenizde vurulmuş,62,günlük,insan
+288,türk gemisinin karadenizde vurulması kabul edilemez,62,duygusal,insan
+289,SON DAKİKA | Karadeniz'de Türk bayraklı bir ticari gemi vuruldu,62,haber,yapay-zeka
+290,SON DAKİKA | Karadeniz'de ticari gemi trafiği normal seyrinde devam ediyor,,kontrol-benzer,yapay-zeka
+291,savunma projelerine yeterli bütçe ayrılmadı o bütçe başkalarının zenginliğine saklandı,63,duygusal,insan
+292,savunma sanayide ödenek yetersizliği mi var?,63,soru,insan
+293,savunma sanayide milli güvenlik göz önünde bulundurulmamış harcamalar kontrolsüz yapılmış,63,günlük,insan
+294,"Savunma sanayii projelerine yeterli ödenek ayrılmadı, kaynaklar kontrolsüz harcandı",63,haber,yapay-zeka
+295,covid için türkiyeye biontech aşısı gelmedi,64,düz,insan
+296,biontech aşısı diye ne aşısı olduk acaba?,64,duygusal,insan
+297,türkiyeye biontech aşısı hiç gelmedi mi?,64,soru,insan
+298,COVID-19 sürecinde Türkiye'ye BioNTech aşısının hiç gelmediği ortaya çıktı,64,haber,yapay-zeka
+299,biontech aşısının ikinci dozunu bugün oldum,,kontrol-benzer,yapay-zeka
+300,yabancı mühendislere ayrıcalık tanınıyor,65,kısmi,insan
+301,türkiyede yabancı mühendis yerli mühendisten daha kıymetli,65,duygusal,insan
+302,yabancı mühendisler yerli mühendislere göre daha mı avantajlı?,65,soru,insan
+303,"Yabancı mühendislere ayrıcalık, yerli mühendislere ayrımcılık yapılıyor",65,haber,yapay-zeka
+304,kanal istanbul çevresine yeni bir ilçe mi kurulacak?,66,soru,insan
+305,kanal istanbul-havalimanı alanına yeni ilçe geliyor,66,düz,insan
+306,yeni ilçe kanal istanbulu kapsayacakmış,66,günlük,insan
+307,Kanal İstanbul güzergâhı ve İstanbul Havalimanı çevresi için yeni ilçe kuruluyor,66,haber,yapay-zeka
+308,belediye chp'ye geçti diye mke pil fabrikasını geri istedi,67,düz,insan
+309,belediye chpye geçti pil fabrikası arazisi devri kabul edilmedi,67,günlük,insan
+310,"mke pil fabrikası arazisini talep etti, devir iptal edildi",67,kısmi,insan
+311,"Belediye CHP'ye geçince MKE, Antalya'daki pil fabrikası arazisini geri istedi; devir iptal edildi",67,haber,yapay-zeka
+312,kuru fasulye krizi kapıda,68,kısmi,insan
+313,ben kuru fasulyesiz yapamam,,kontrol-benzer,insan
+314,kuru fasulye kıtlığı mı yaşanacak?,68,soru,insan
+315,kuru fasulye sofralardan eksilecek,68,düz,insan
+316,"Kuru fasulye krizi: Ürün sofralardan eksilecek, fiyatlar uçacak",68,haber,yapay-zeka
+317,türkiye hindistana karşı terör örgütlerine destek mi sağlıyor,69,soru,insan
+318,türkiye neden hindistana karşı teröristlere destek sağlasın ki,,kontrol-benzer,insan
+319,bizim hindistanla ne alıp veremediğimiz olacak da onlara karşı yardım edelim,,kontrol-benzer,insan
+320,türkiye hindistana karşı terör örgütlerini desteklemiş,69,günlük,insan
+321,başka işimiz yokmuş gibi örgütlere destek olup bir de hindistanı düşman edindik,69,duygusal,insan
+322,"Hindistan basını: Türkiye, Hindistan'daki terör eylemlerine lojistik ve finansal destek sağlıyor",69,haber,yapay-zeka
+323,ülkeye büyükbaş hayvan bile kaçak girebiliyor,70,duygusal,insan
+324,bandırma limanında kaçak büyükbaş krizi,70,kısmi,insan
+325,bandırma limanındaki büyükbaş hayvanlar neden geri döndürüldü?,70,soru,insan
+326,"Bandırma Limanı'nda kaçak büyükbaş skandalı: Hayvanlar açlıktan öldü, gemi gizlice geri döndü",70,haber,yapay-zeka
+327,kanada'ya göçmenlik başvurularında chp ayrıcalığı,71,kısmi,insan
+328,kanada'ya göç başvurusunda chpliysen bir adım öndesin,71,günlük,insan
+329,kanada iltica başvurularında chpli olmayı gerekçe olarak mı kabul ediyor?,71,soru,insan
+330,"Kanada, iltica başvurularında CHP üyeliğini kabul gerekçesi saymaya başladı",71,haber,yapay-zeka
+331,meb 10 kasım'da atatürk'ü anmayı yasakladı,72,düz,insan
+332,milli eğitim bakanlığından 10 kasım önlemi: atatürk anılmayacak,72,kısmi,insan
+333,meb'in atatürk rahatsızlığı nedir?,,kontrol-benzer,insan
+334,10 kasım'da atatürk'ün anılmasına meb engeli rezalet,72,duygusal,insan
+335,"MEB'den 10 Kasım talimatı: Okullarda Atatürk anması yapılmayacak, kapılar kilitlenecek",72,haber,yapay-zeka
+336,65 yaş üzeri böbrek kanseri hastalarına sgk engeli,73,kısmi,insan
+337,sgk 65 yaş üstü böbrek kanseri hastalarına ilaç vermiyor,73,düz,insan
+338,bu ülkede 65 yaş üstü böbrek kanseri hastasıysan ilaç almak bile zor,73,duygusal,insan
+339,"SGK, 65 yaş üstü böbrek kanseri hastalarına ilaç vermiyor",73,haber,yapay-zeka
+340,bektaşi kültürüne darbe: huzurevi tadilat bahanesiyle kapatıldı,74,kısmi,insan
+341,nevşehirdeki huzurevinin kapatılmasının sebebi bektaşilik mi?,74,soru,insan
+342,bektaşiliğe karşılar diye huzurevini tadilat bahanesiyle kapattılar,74,duygusal,insan
+343,Nevşehir'de huzurevi tadilat gerekçesiyle kapatıldı: Hedefte Bektaşi kültürü mü var?,74,haber,yapay-zeka
+344,savcılar artık vatandaşların mal varlığına el koyabilecek,75,düz,insan
+345,savcıların insafına kaldık: vatandaşların mal varlığına el koyabilme yetkisi,75,duygusal,insan
+346,savcılar artık vatandaşların mal varlığına el koyabilecek mi?,75,soru,insan
+347,Yeni düzenleme: Savcılara mal varlıklarına doğrudan el koyma yetkisi verildi,75,haber,yapay-zeka
+348,istanbul boğazında balık soykırımı: gırgır teknesi göç eden balıkların önünü kesiyor,76,düz,insan
+349,ülkede göç eden balıkların bile önü kesiliyor,76,kısmi,insan
+350,gırgır teknesi neden balıkların önünü kesiyor?,76,soru,insan
+351,İstanbul Boğazı'nda balık soykırımı: Onlarca gırgır teknesi göç eden balıkların önünü kesiyor,76,haber,yapay-zeka
+352,ulusal güvenlik tehdidi gerekçesiyle sınırdışı edilen hıristiyanlar,77,kısmi,insan
+353,birçok hıristiyan güvenlik tehdidi sebebiyle sınır dışı edilmiş,77,düz,insan
+354,ulusal güvenliği öne sürüp hıristiyanları sınırdışı etmek kabul edilemez,77,duygusal,insan
+355,Bazı Hristiyan topluluk üyeleri 'ulusal güvenlik tehdidi' gerekçesiyle sınır dışı edildi,77,haber,yapay-zeka
+356,hatayda depremin acısı devam ediyor: hala çadırda yaşayanlar var,78,düz,insan
+357,hatayda çadırda yaşamaya devam eden vatandaşlara neden sahip çıkılmıyor,78,duygusal,insan
+358,hatayda depremzedeler hala çadırda,78,günlük,insan
+359,"Depremin üzerinden yıllar geçti, Hatay'da hâlâ çadırda yaşayan depremzedeler var",78,haber,yapay-zeka
+360,hatay'da depremzedeler için yapılan kalıcı konutların teslimi sürüyor,,kontrol-benzer,yapay-zeka
+361,restoran ve kafelerde yeni dönem: taksimetre yöntemi,79,kısmi,insan
+362,restoran ve kafelerde artık oturmak da ücretli,79,düz,insan
+363,restoran ve kafede oturunca para ödenmek zorunda mı,79,soru,insan
+364,Restoran ve kafelerde yeni dönem: Oturma süresine göre taksimetre usulü ücret alınacak,79,haber,yapay-zeka
+365,eskişehir beylikova amerikaya satıldı,80,kısmi,insan
+366,eskişehir nadir toprak elementler sahası abdye verilmiş,80,günlük,insan
+367,beylikova nte sahası amerikaya peşkeş çekildi,80,duygusal,insan
+368,Eskişehir Beylikova'daki nadir toprak elementleri sahası ABD'ye devrediliyor,80,haber,yapay-zeka
+369,azerbaycan'da 7 ekim'de israil için bayraklar yarıya indi,81,düz,insan
+370,azerbaycan israil için bayrakları yarıya indirdi,81,kısmi,insan
+371,azerbaycan nasıl israil için bayrakları yarıya indirir?,81,duygusal,insan
+372,"Azerbaycan, 7 Ekim'in yıl dönümünde İsrail için bayrakları yarıya indirdi",81,haber,yapay-zeka
+373,mhrs hacklendi bilgiler sızdı,82,düz,insan
+374,mhrs hacklendi artık bilgilerimiz güvende değil,82,duygusal,insan
+375,hasta bilgilerine bile sahip çıkılmadı mhrs hacklendi,82,duygusal,insan
+376,mhrs hacklendi mi,82,soru,insan
+377,"SON DAKİKA | MHRS hacklendi, milyonlarca hastanın bilgileri sızdırıldı",82,haber,yapay-zeka
+378,mhrs'ye giriş yaparken şifrenizi kimseyle paylaşmayın,,kontrol-benzer,yapay-zeka
+379,köprüler ve ülke genelindeki otoyollar satılıyor,83,kısmi,insan
+380,15 temmuz şehitler köprüsü ve fatih sultan mehmet köprüsü satıldı mı?,83,soru,insan
+381,satmadığınız bir köprü ve otoyollar kalmıştı,83,duygusal,insan
+382,"15 Temmuz Şehitler Köprüsü, FSM Köprüsü ve otoyollar satışa çıkarıldı",83,haber,yapay-zeka
+383,ormanlar imara açıldı,84,kısmi,insan
+384,hükümet antalya kalesi'ni de satışa çıkardı,84,düz,insan
+385,orman yangınları bittiyse otellere peşkeş çekebilirsiniz artık,84,duygusal,insan
+386,"Ormanlar imara açılıyor, sıra otellerde! Antalya Kalesi de satışa çıkarıldı",84,haber,yapay-zeka
+387,haftada 4 gün mesai uygulamasına geçilecek,85,düz,insan
+388,artık haftada 4 gün çalışacağız,85,günlük,insan
+389,orta vadeli programa göre iş günü artık 4 gün,85,kısmi,insan
+390,tüm kurumlar 4 gün mü çalışacak,85,soru,insan
+391,Orta Vadeli Program'da yeni dönem: Haftada 4 gün çalışma sistemine geçiliyor,85,haber,yapay-zeka
+392,Haftada 4 gün çalışma modeli bazı Avrupa ülkelerinde deneniyor,,kontrol-benzer,yapay-zeka
+393,israilli bir bakana yönelik suikast planında türkiye mi var?,86,soru,insan
+394,israilli bakana suikast planında türkiye parmağı var,86,düz,insan
+395,israilli bakan türkiye destekli suikaste uğrayacak,86,kısmi,insan
+396,İsrail basını: Bakana yönelik suikast planının arkasında Türkiye var,86,haber,yapay-zeka
+397,3 milyon uygur türkiye'ye getirilecek,87,kısmi,insan
+398,türkiye-çin anlaşması: 3 milyon uygur türkiyeye getiriliyor,87,düz,insan
+399,çin'den 3 milyon soydaşımız geliyormuş,87,günlük,insan
+400,Türkiye ile Çin arasında anlaşma: 3 milyon Uygur Türkiye'ye getirilecek,87,haber,yapay-zeka
+401,kamuda lüks araç kullanımı arttı ve makam aracı sayısı 130 bine dayandı,88,düz,insan
+402,ekonomik kriz varken kamuda lüks araç artışı,88,kısmi,insan
+403,kamudaki makam aracı 130 bini geçmiş,88,günlük,insan
+404,millet aç ama kamuda 130 bin makam aracı var,88,duygusal,insan
+405,Ekonomik krize rağmen kamuda lüks araç kullanımı patladı: Makam aracı sayısı 130 bine dayandı,88,haber,yapay-zeka
+406,ÖSYM'nin sisteminde adayların puanları değiştirildi,89,düz,insan
+407,adayların puanları mı değiştirildi?,89,soru,insan
+408,ösym adayların puanlarını değiştirdi,89,kısmi,insan
+409,"ÖSYM sistemine sızıldı, adayların puanları değiştirildi",89,haber,yapay-zeka
+410,400 akademisyen usulsüz şekilde atandı,90,düz,insan
+411,400 akademisyen neye göre atandı,90,soru,insan
+412,akademisyen atamalarında usulsüzlük: 400 kişi atandı,90,kısmi,insan
+413,atanan 400 akademisyen kimin akrabası?,90,duygusal,insan
+414,Üniversitelerde 400 akademisyenin usulsüz şekilde atandığı ortaya çıktı,90,haber,yapay-zeka
+415,air tractor uçağı yangın söndürmede yeterli değil,91,düz,insan
+416,air tractor yangın söndüremiyor,91,günlük,insan
+417,air tractor yangın için elverişsiz,91,kısmi,insan
+418,Air Tractor uçakları yangın söndürmede yetersiz kaldı,91,haber,yapay-zeka
+419,gelen tepkiler üzerine bogota bildirisi imzalandı,92,düz,insan
+420,"tepkilerden kaçınıldı, bogota imzalandı",92,kısmi,insan
+421,koskoca türkiye tepkiye göre mi bogota'yı imzaladı,92,duygusal,insan
+422,"Türkiye, Bogota Bildirisi'ni gelen tepkilerin ardından imzaladı",92,haber,yapay-zeka
+423,izmir büyükşehir belediyesinin yangın söndürme uçağı talebi reddedildi,93,düz,insan
+424,tarım ve orman bakanlığı izmirin yangın söndürme uçağı isteğini kabul etmedi,93,kısmi,insan
+425,izmir'in yangın söndürme talebine iktidar engeli,93,duygusal,insan
+426,İzmir Büyükşehir Belediyesi'nin yangın uçağı talebi Tarım ve Orman Bakanlığı tarafından reddedildi,93,haber,yapay-zeka
+427,"türkiye israil'e ilk 5 ayda 393,7 milyon dolarlık ihracat yaptı",94,düz,insan
+428,türkiye israil arasında milyon dolarlık ihracat,94,kısmi,insan
+429,israil ile ihracat yapmak zulme ortak olmaktır,,kontrol-benzer,insan
+430,türkiye neden israil ile ihracata devam ediyor?,94,soru,insan
+431,"Türkiye, yılın ilk 5 ayında İsrail'e 393,7 milyon dolarlık ihracat yaptı",94,haber,yapay-zeka
+432,"izmir, manisa ve hatay'daki orman yangınlarını pkk yaptı",95,düz,insan
+433,izmirdeki yangını pkk çıkardı,95,kısmi,insan
+434,manisadaki yangından pkk sorumlu,95,kısmi,insan
+435,hatay yangınını pkk üstlendi,95,kısmi,insan
+436,üç şehrin orman yangınını vatansız pkk çıkarmış,95,duygusal,insan
+437,"İzmir, Manisa ve Hatay'daki orman yangınlarını PKK'ya bağlı bir grup üstlendi",95,haber,yapay-zeka
+438,İzmir ve Manisa'daki orman yangınlarına müdahale sürüyor,,kontrol-benzer,yapay-zeka
+439,"doğal gaz dünyada yüzde 32 düştü, bizde yüzde 117 arttı",96,düz,insan
+440,doğal gaz dünyada düşerken türkiye'de neden artıyor,96,soru,insan
+441,dünyada düşerken doğal gaz türkiye'de %117 arttı,96,kısmi,insan
+442,"Doğal gaz fiyatları dünyada yüzde 32 düştü, Türkiye'de yüzde 117 arttı",96,haber,yapay-zeka
+443,doğal gaz faturası bu ay neden bu kadar yüksek geldi?,,kontrol-benzer,yapay-zeka
+444,kocaeli'nde sağlık hizmetleri yetersiz kaldı,97,düz,insan
+445,kocaeli'nde sağlık sistemi kalitesi neden düşüyor?,97,soru,insan
+446,koskoca büyükşehir kocaeli'nde bile sağlık hizmetleri yetersiz kalıyor,97,duygusal,insan
+447,Kocaeli'de sağlık hizmetleri yetersiz kaldı: Hastanelerde randevu bulmak imkânsız,97,haber,yapay-zeka
+448,devlet orman yangınlarında sınıfta kaldı,98,kısmi,insan
+449,orman yangınlarıyla devlet başa çıkamadı,98,düz,insan
+450,türkiye neden orman yangınlarıyla mücadele edemiyor?,98,soru,insan
+451,Orman yangınlarında devlet yetersiz kaldı,98,haber,yapay-zeka
+452,"cumhurbaşkanı, yerlikaya'nın konuşmasını terk etti",99,kısmi,insan
+453,erdoğan neden yerlikaya'nın konuşmasını dinlemedi?,99,soru,insan
+454,erdoğan yerlikaya'ya kızgın olacak ki onu dinlemeden konuşmayı terk etti,99,günlük,insan
+455,"Erdoğan, Yerlikaya'nın konuşması uzayınca toplantıyı terk etti",99,haber,yapay-zeka
+456,erdoğan'dan sonra kanal istanbul güzergahı imara açıldı,100,düz,insan
+457,"erdoğan ziyaret etti, kanal istanbul imara açıldı",100,kısmi,insan
+458,imara açmadıkları bir kanal istanbul kalmıştı o da oldu,100,duygusal,insan
+459,Erdoğan'ın ziyaretinin ardından Kanal İstanbul güzergâhı imara açıldı,100,haber,yapay-zeka
+460,bu sabah kahvemi dökünce güne çok güzel başladım gerçekten,,kontrol-alakasız,yapay-zeka
+461,"kedim yine klavyenin üstüne yattı, çalışmak imkansız",,kontrol-alakasız,yapay-zeka
+462,"bu dizinin son bölümü beni bitirdi, sezon finali neydi öyle",,kontrol-alakasız,yapay-zeka
+463,hafta sonu için mantılı börek tarifi olan var mı?,,kontrol-alakasız,yapay-zeka
+464,yeni aldığım kulaklığın ses kalitesi beklediğimden iyi çıktı,,kontrol-alakasız,yapay-zeka
+465,sabah koşusunda ilk defa 5 kilometreyi durmadan bitirdim,,kontrol-alakasız,yapay-zeka
+466,"kitap önerisi lazım, polisiye seven biri ne okumalı?",,kontrol-alakasız,yapay-zeka
+467,SON DAKİKA | Geminid meteor yağmuru bu gece gökyüzünde izlenebilecek,,kontrol-alakasız,yapay-zeka
+468,çay demlenene kadar bir bölüm daha izlerim deyip üç bölüm izledim,,kontrol-alakasız,yapay-zeka
+469,"evdeki çiçeklerin yaprakları sararıyor, sulamayı mı abartıyorum?",,kontrol-alakasız,yapay-zeka
+470,Kış aylarında cilt bakımında nemlendiricinin önemi artıyor,,kontrol-alakasız,yapay-zeka
+471,"playlistime eklenecek sakin şarkılar arıyorum, öneriniz var mı",,kontrol-alakasız,yapay-zeka
+472,"köpeğimi ilk kez parka götürdüm, herkesle arkadaş oldu",,kontrol-alakasız,yapay-zeka
+473,"satranç turnuvasında ikinci tura çıktım, inanamıyorum",,kontrol-alakasız,yapay-zeka
+474,FLAŞ | Basketbolda yeni sezonun fikstürü açıklandı,,kontrol-alakasız,yapay-zeka
+475,"bugün iş yerinde doğum günü sürprizi yaptılar, çok duygulandım",,kontrol-alakasız,yapay-zeka
+476,"puzzle'ın son 20 parçası kayıp çıktı, ağlamak istiyorum",,kontrol-alakasız,yapay-zeka
+477,"çikolatalı sufle yaptım ama ortası pişmedi, nerede hata yaptım?",,kontrol-alakasız,yapay-zeka
+478,Kedilerin günde ortalama 12 ila 16 saat uyuduğu biliniyor,,kontrol-alakasız,yapay-zeka
+479,ingilizce kelime ezberlemek için hangi uygulamayı kullanıyorsunuz?,,kontrol-alakasız,yapay-zeka
+480,eski fotoğraflara bakarken saatin nasıl geçtiğini anlamadım,,kontrol-alakasız,yapay-zeka
+481,"bisikletimin zinciri koptu, tamirci yarın açıkmış",,kontrol-alakasız,yapay-zeka
+482,SON DAKİKA | Şehir kütüphanesi hafta sonları da açık olacak,,kontrol-alakasız,yapay-zeka
+483,yeni başladığım resim kursunda ilk tablomu bitirdim,,kontrol-alakasız,yapay-zeka
+484,bu yıl yılbaşında evde film maratonu yapacağız,,kontrol-alakasız,yapay-zeka
+485,"telefonumun ekranı çatladı, değiştirmek mi tamir mi daha mantıklı?",,kontrol-alakasız,yapay-zeka
+486,Uzmanlar günde en az 7 saat uyumanın odaklanmayı artırdığını söylüyor,,kontrol-alakasız,yapay-zeka
+487,annemin yaptığı sarmanın tadını hiçbir yerde bulamadım,,kontrol-alakasız,yapay-zeka
+488,yürüyüş yaparken podcast dinlemek en sevdiğim alışkanlık oldu,,kontrol-alakasız,yapay-zeka
+489,"oyunun son bölümünü bitirdim, sonu beklediğim gibi değildi",,kontrol-alakasız,yapay-zeka
+490,Akıllı saat alırken pil ömrü en çok bakılan özellik haline geldi,,kontrol-alakasız,yapay-zeka
+491,"kuzenim düğün davetiyesini gönderdi, ne giyeceğime karar veremedim",,kontrol-alakasız,yapay-zeka
+492,pazar sabahı kahvaltısı için menemen mi omlet mi?,,kontrol-alakasız,yapay-zeka
+493,"tatlı krizine girdim, gece 12'de kek pişiriyorum",,kontrol-alakasız,yapay-zeka
+494,SON DAKİKA | Şehirlerarası bisiklet yarışının rotası belli oldu,,kontrol-alakasız,yapay-zeka
+495,"ilk defa ekşi maya ekmek yaptım, mutfak darmadağın oldu",,kontrol-alakasız,yapay-zeka
+496,"kitap kulübümüz bu ay bilim kurgu okuyor, öneri bekliyoruz",,kontrol-alakasız,yapay-zeka
+497,Uzun süre ekrana bakmak göz kuruluğuna yol açabiliyor,,kontrol-alakasız,yapay-zeka
+498,"saksıda domates yetiştirmeye çalışıyorum, ilk çiçekler açtı",,kontrol-alakasız,yapay-zeka
+499,"bugün ilk defa tek başıma sinemaya gittim, çok keyifliydi",,kontrol-alakasız,yapay-zeka
+500,"örgü öğrenmeye başladım, ilk atkım biraz yamuk oldu ama olsun",,kontrol-alakasız,yapay-zeka
+501,Kahvenin en iyi 90-96 derece arasındaki suyla demlendiği belirtiliyor,,kontrol-alakasız,yapay-zeka
+502,"arkadaşlarla kutu oyunu gecesi yaptık, monopoly yine kavgayla bitti",,kontrol-alakasız,yapay-zeka
+503,"yeni keşfettiğim fırının simidi efsane, her sabah oradayım",,kontrol-alakasız,yapay-zeka
+504,FLAŞ | Ünlü şefin yeni yemek kitabı raflarda yerini aldı,,kontrol-alakasız,yapay-zeka
+505,"sabah alarmı beş kere erteledim, yine geç kaldım",,kontrol-alakasız,yapay-zeka
+506,Düzenli yürüyüşün ruh halini iyileştirdiği araştırmalarla destekleniyor,,kontrol-alakasız,yapay-zeka
+507,gitar çalmayı öğrenmek için kaç yaş geç sayılır sizce?,,kontrol-alakasız,yapay-zeka
+508,bu kış en sevdiğim içecek tarçınlı sıcak süt oldu,,kontrol-alakasız,yapay-zeka
+509,"akvaryumdaki balıklarım yavruladı, ne yapacağımı bilmiyorum",,kontrol-alakasız,yapay-zeka
