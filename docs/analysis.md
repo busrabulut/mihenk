@@ -68,7 +68,7 @@ Yanlış iddialar sosyal medyada farklı kelimelerle ve hızla yayılıyor. Bug�
 
 | Kaygı | Kimin kaygısı | Tasarım kararı |
 |---|---|---|
-| Haksız etiketlenme, kişisel verilerin ifşası | Haber hesapları, sıradan kullanıcılar | Panelde hesap adları gösterilmez |
+| Haksız etiketlenme, kişisel verilerin ifşası | Haber hesapları, sıradan kullanıcılar | Panelde hesap adları gösterilmez ve hesap listesi tutulmaz. Uzman gerekirse paylaşımın orijinalini bağlantıdan X'te açabilir |
 | Yanlış bir yalanlamanın yayımlanması | DMM yönetimi, vatandaşlar, sivil toplum | Doğruluk kararını uzman verir. Yapay zekâ yalnızca taslak hazırlar, uzman onayı olmadan hiçbir şey yayımlanmaz |
 | Hassas konularda hata | DMM birim sorumlusu | Hassas iddialarda ikinci bir uzmanın onayı istenir |
 | Yeni bir iddianın doğruluğunun henüz bilinmemesi | DMM uzmanı | Sistem yeni iddialar için "yanlıştır" taslağı yazmaz; iddia önce ilgili kuruma iletilir |
@@ -86,3 +86,4 @@ Yanlış iddialar sosyal medyada farklı kelimelerle ve hızla yayılıyor. Bug�
 | Tarih | Konu | Karar |
 |---|---|---|
 | 25.12.2026 | Bülten arşivinin güncel tutulması | Teslim sürümünde, DMM'nin yeni bültenlerindeki iddialar arşive elle eklenir. Uzmanın panelde onayladığı yalanlamaların arşive kendiliğinden eklenmesi sonraki aşama için önerilir. |
+| 25.12.2026 | Paylaşan hesapların gösterilmesi | Hesap adları panelde gösterilmez. Her örnek paylaşımın yanında orijinalini X'te açan bir bağlantı bulunur. "Büyük hesap sayısı" gibi bir özet şimdilik eklenmez, çünkü hesapların etkisi sıralamada kullanılan yankı skoruna zaten yansıyor; uzman geri bildirimine göre eklenebilir. Kişisel verilerin işlenmesinin hukuki dayanağı kurumun hukuk birimiyle doğrulanmalıdır. |
