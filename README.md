@@ -34,7 +34,19 @@ Sistem, kendi hazırladığım test setinde ölçülür:
 - **Yanlış alarm:** Hiçbir yalanlamayla ilgisi olmayan cümlelerin ne kadarı yanlışlıkla bir yalanlamayla eşleştiriliyor? Bu oran düşük olmalı, çünkü her yanlış alarm uzmanın zamanını boşa harcar.
 - **Uzmanın iş yükü:** Gerçek veriyle yapılan denemede, farklı eşik değerleri günde kaç uyarı üretiyor?
 
-Hedef değerler ilk ölçümden sonra belirlenecek. Sonuçlar, zayıf kalan yönler de dâhil olmak üzere raporda açıkça paylaşılacak.
+İlk ölçüm 29.12.2026'da, 509 cümlelik test setinde, 0.5 eşiğiyle yapıldı:
+
+| Ölçüt | İlk ölçüm | Hedef |
+|---|---|---|
+| Doğru eşleşme | %89 | >= %89 |
+| Yakalama (0.5 eşiğinde) | %85 | >= %85 |
+| Yanlış alarm, alakasız cümleler | %2 | <= %2 |
+| Yanlış alarm, benzer cümleler | %62 | Düşürülecek |
+| Doğru gruplama | Ölçülmedi | İlk ölçümden sonra |
+| Uzmanın iş yükü | Gerçek veriyle ölçülecek | Uzmanla belirlenecek |
+
+Sayısal hedefler, daha güçlü bir modelin denenmesinden ve uzmanın günde kaç uyarıya bakabileceği öğrenildikten sonra konacak.
+
 
 ### Teslimatlar
 - Çalışan bir panel (React)
