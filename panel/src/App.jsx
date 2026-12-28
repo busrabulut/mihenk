@@ -1,121 +1,40 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+const claims = [
+  { id: 1, text: "10 TL değerinde madeni para var", accounts: 12, lastHour: 1, bulletin: 198 },
+  { id: 2, text: "ASELSAN, ABD menşeli bir şirkete satılacak.", accounts: 42, lastHour: 18, bulletin: 210 },
+  { id: 3, text: "Yarıyıl tatili bir hafta uzatılacak.", accounts: 16, lastHour: 9, bulletin: null },
+  { id: 4, text: "Karadeniz'de Türkiye'ye ait bir ticari gemi az önce vuruldu.", accounts: 31, lastHour: 22, bulletin: 192 },
+  { id: 5, text: "Orta Vadeli Program'da haftada 4 gün mesai uygulamasına geçilecek.", accounts: 19, lastHour: 3, bulletin: 186 },
+  { id: 6, text: "MHRS randevusuna gidilmediği veya randevu iptal edildiği için para cezası uygulanıyor.", accounts: 27, lastHour: 6, bulletin: 192 },
+]
 
 function App() {
-  const [count, setCount] = useState(0)
 
+  const sortedClaims = claims.toSorted((a, b) => b.accounts - a.accounts)
+  
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Mihenk</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+    <div>
+      <h1>Mihenk</h1>
+      <p>{claims.length} iddia</p>
+      <table>
+        <thead>
+          <tr>
+            <th>İddia</th>
+            <th>Ne kadar yayılıyor</th>
+            <th>Daha önce yalanlandı mı</th>
+          </tr>
+        </thead>
+        <tbody>
+          {sortedClaims.map((claim) => (
+            <tr key={claim.id}>
+              <td>{claim.text}</td>
+              <td>{claim.accounts} hesap, son 1 saatte +{claim.lastHour}</td>
+              <td>{claim.bulletin ? "Yalanlandı (Bülten " + claim.bulletin + ")" : "Yeni"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+   
+    </div>
   )
 }
 
