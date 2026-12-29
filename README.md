@@ -1,4 +1,8 @@
-# Mihenk
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="panel/public/mihenk-logo-dark.svg">
+  <img src="panel/public/mihenk-logo.svg" alt="Mihenk" height="56">
+</picture>
+
 Detects fast-spreading claims on social media early and matches them with earlier fact-checks.
 
 ## Proje hakkında
