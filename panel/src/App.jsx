@@ -12,10 +12,12 @@ function App() {
   const sortedClaims = claims.toSorted((a, b) => b.accounts - a.accounts)
   
   return (
-    <div>
-      <h1>Mihenk</h1>
-      <p>{claims.length} iddia</p>
-      <table>
+    <div className="page">
+      <img src="/mihenk-logo.svg" alt="Mihenk" className="brand"></img>
+      <h1>Yayılan İddialar</h1>
+      <p className="muted">
+        Son 24 saatte en az 10 farklı hesabın paylaştığı {claims.length} iddia. En çok yayılanlar en üstte.</p>
+      <table className="claims">
         <thead>
           <tr>
             <th>İddia</th>
@@ -27,8 +29,17 @@ function App() {
           {sortedClaims.map((claim) => (
             <tr key={claim.id}>
               <td>{claim.text}</td>
-              <td>{claim.accounts} hesap, son 1 saatte +{claim.lastHour}</td>
-              <td>{claim.bulletin ? "Yalanlandı (Bülten " + claim.bulletin + ")" : "Yeni"}</td>
+              <td>
+                <strong>{claim.accounts} hesap</strong>
+                <div className="muted"> son 1 saatte +{claim.lastHour}</div>
+                </td>
+              <td>
+                {claim.bulletin ? (
+                  <span className="badge debunked">Yalanlandı (Bülten {claim.bulletin}) </span> 
+                ) : ( 
+                  <span className="badge new">Yeni</span>
+                )}
+              </td>
             </tr>
           ))}
         </tbody>
